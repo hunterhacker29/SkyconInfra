@@ -14350,3 +14350,258 @@
     flex-basis: 30px !important;
   }
 }
+
+
+
+/* =========================================================
+   FINAL MOBILE HERO FIX
+   1. Keep all 3 statistics fully inside the phone viewport.
+   2. Prevent the first 25+ item from being clipped.
+   3. Keep desktop/tablet layout unchanged.
+   ========================================================= */
+
+.hero-stats-mobile-fixed {
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 700px) {
+  .hero-stats-mobile-fixed {
+    left: 12px !important;
+    right: auto !important;
+    transform: none !important;
+
+    width: calc(100% - 24px) !important;
+    max-width: calc(100% - 24px) !important;
+
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero-stats-mobile-fixed > div {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+
+    box-sizing: border-box !important;
+    overflow: hidden !important;
+
+    padding: 10px 8px !important;
+  }
+
+  .hero-stats-mobile-fixed > div:first-child {
+    padding-left: 8px !important;
+  }
+
+  .hero-stats-mobile-fixed strong {
+    display: block !important;
+    margin: 0 0 5px !important;
+
+    font-size: 21px !important;
+    line-height: 1 !important;
+    white-space: nowrap !important;
+  }
+
+  .hero-stats-mobile-fixed span {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+
+    font-size: 7.5px !important;
+    line-height: 1.3 !important;
+
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  /* Keep the slideshow dots above the statistics. */
+  .hero-controls {
+    right: 12px !important;
+    bottom: 88px !important;
+  }
+}
+
+@media (max-width: 430px) {
+  .hero-stats-mobile-fixed {
+    left: 9px !important;
+    width: calc(100% - 18px) !important;
+    max-width: calc(100% - 18px) !important;
+  }
+
+  .hero-stats-mobile-fixed > div {
+    padding-left: 6px !important;
+    padding-right: 6px !important;
+  }
+
+  .hero-stats-mobile-fixed > div:first-child {
+    padding-left: 6px !important;
+  }
+
+  .hero-stats-mobile-fixed strong {
+    font-size: 19px !important;
+  }
+
+  .hero-stats-mobile-fixed span {
+    font-size: 7px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-stats-mobile-fixed {
+    left: 7px !important;
+    width: calc(100% - 14px) !important;
+    max-width: calc(100% - 14px) !important;
+  }
+
+  .hero-stats-mobile-fixed > div {
+    padding-left: 5px !important;
+    padding-right: 5px !important;
+  }
+
+  .hero-stats-mobile-fixed strong {
+    font-size: 18px !important;
+  }
+
+  .hero-stats-mobile-fixed span {
+    font-size: 6.5px !important;
+  }
+}
+
+
+
+/* =========================================================
+   FINAL FIX — MOBILE HERO STATS ALIGNMENT
+   Fixes stats being pushed off-screen
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  .hero .hero-stats {
+    position: absolute !important;
+
+    left: 18px !important;
+    right: 18px !important;
+
+    width: auto !important;
+
+    /* IMPORTANT:
+       Base rule has translateX(-50%).
+       Remove it on mobile or stats shift left. */
+    transform: none !important;
+
+    margin: 0 !important;
+
+    bottom: 0 !important;
+
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+
+    box-sizing: border-box !important;
+  }
+
+  .hero .hero-stats > div {
+    min-width: 0 !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+
+    padding: 12px 8px 10px !important;
+
+    overflow: visible !important;
+  }
+
+  .hero .hero-stats > div:first-child {
+    padding-left: 8px !important;
+  }
+
+  .hero .hero-stats strong {
+    display: block !important;
+
+    margin: 0 0 6px !important;
+
+    font-size: 21px !important;
+    line-height: 1 !important;
+
+    white-space: nowrap !important;
+  }
+
+  .hero .hero-stats span {
+    display: block !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    font-size: 8px !important;
+    line-height: 1.35 !important;
+
+    white-space: normal !important;
+
+    overflow-wrap: break-word !important;
+  }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 520px) {
+
+  .hero .hero-stats {
+    left: 17px !important;
+    right: 17px !important;
+
+    width: auto !important;
+
+    transform: none !important;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .hero .hero-stats > div {
+    min-height: 74px !important;
+
+    padding: 10px 6px !important;
+  }
+
+  .hero .hero-stats strong {
+    font-size: 20px !important;
+    margin-bottom: 5px !important;
+  }
+
+  .hero .hero-stats span {
+    font-size: 7px !important;
+    line-height: 1.35 !important;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+  .hero .hero-stats {
+    left: 14px !important;
+    right: 14px !important;
+
+    width: auto !important;
+
+    transform: none !important;
+  }
+
+  .hero .hero-stats > div {
+    min-height: 70px !important;
+    padding: 9px 5px !important;
+  }
+
+  .hero .hero-stats strong {
+    font-size: 18px !important;
+  }
+
+  .hero .hero-stats span {
+    font-size: 6.5px !important;
+  }
+}
