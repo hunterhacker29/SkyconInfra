@@ -369,7 +369,7 @@ export default function Home() {
             </Link>
 
             <a
-              href="https://wa.me/919779711434"
+              href="https://wa.me/917977411434"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-glass"
@@ -391,19 +391,19 @@ export default function Home() {
             </span>
           </div>
 
-          <div>
+          {/* <div>
             <strong>12+</strong>
             <span>
               Exterior painting works
             </span>
-          </div>
+          </div> */}
 
-          <div>
+          {/* <div>
             <strong>4+</strong>
             <span>
               Structural repair works
             </span>
-          </div>
+          </div> */}
 
         </div>
 
@@ -1258,7 +1258,7 @@ export default function Home() {
                 ].join("\n");
 
                 const whatsappUrl =
-                  `https://wa.me/919779711434?text=${encodeURIComponent(
+                  `https://wa.me/917977411434?text=${encodeURIComponent(
                     message
                   )}`;
 
