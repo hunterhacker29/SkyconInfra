@@ -1,0 +1,2749 @@
+/* =========================================================
+   SKYCON INFRA — COMPANY PROFILE
+   Premium Profile Page
+   ========================================================= */
+
+.company-profile {
+  --profile-navy: #061d32;
+  --profile-navy-2: #0a2943;
+  --profile-red: #e5322f;
+  --profile-ink: #10283d;
+  --profile-muted: #63788a;
+  --profile-line: #dce5eb;
+  --profile-soft: #f3f7f9;
+  --profile-white: #ffffff;
+
+  color: var(--profile-ink);
+  background: var(--profile-white);
+  overflow: hidden;
+}
+
+.profile-wrap {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+/* =========================================================
+   TYPOGRAPHY
+   ========================================================= */
+
+.company-profile h1,
+.company-profile h2,
+.company-profile h3,
+.company-profile p {
+  margin-top: 0;
+}
+
+.company-profile h1,
+.company-profile h2,
+.company-profile h3 {
+  letter-spacing: -0.045em;
+}
+
+.profile-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+
+  color: #688095;
+}
+
+.profile-eyebrow::before {
+  content: "";
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+}
+
+.profile-eyebrow-light {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.profile-hero {
+  position: relative;
+  min-height: 720px;
+
+  display: flex;
+  align-items: center;
+
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(229, 50, 47, 0.14),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #04182b 0%,
+      #082944 55%,
+      #061d32 100%
+    );
+
+  color: #fff;
+  padding: 145px 0 90px;
+}
+
+.profile-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image:
+    linear-gradient(
+      rgba(255,255,255,0.025) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(255,255,255,0.025) 1px,
+      transparent 1px
+    );
+
+  background-size: 70px 70px;
+
+  pointer-events: none;
+}
+
+.profile-hero-grid {
+  position: relative;
+  z-index: 1;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.65fr);
+  gap: 100px;
+
+  align-items: end;
+}
+
+.profile-hero-copy {
+  max-width: 800px;
+}
+
+.profile-hero h1 {
+  margin: 24px 0 30px;
+
+  font-size: clamp(58px, 7.3vw, 108px);
+  line-height: 0.91;
+
+  letter-spacing: -0.075em;
+  font-weight: 800;
+}
+
+.profile-hero h1 span {
+  color: var(--profile-red);
+}
+
+.profile-hero-copy > p {
+  max-width: 710px;
+
+  margin-bottom: 38px;
+
+  color: rgba(255,255,255,0.67);
+
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.profile-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.profile-btn {
+  min-height: 50px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  padding: 0 20px;
+
+  border: 1px solid transparent;
+
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  text-decoration: none;
+
+  transition:
+    transform 180ms ease,
+    background 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.profile-btn:hover {
+  transform: translateY(-2px);
+}
+
+.profile-btn-red {
+  background: var(--profile-red);
+  color: #fff;
+}
+
+.profile-btn-red:hover {
+  background: #c92825;
+}
+
+.profile-btn-outline {
+  border-color: rgba(255,255,255,0.25);
+  color: #fff;
+  background: transparent;
+}
+
+.profile-btn-outline:hover {
+  border-color: rgba(255,255,255,0.55);
+  background: rgba(255,255,255,0.05);
+}
+
+.profile-btn-white {
+  background: #fff;
+  color: var(--profile-navy);
+}
+
+.profile-hero-side {
+  border-left: 1px solid rgba(255,255,255,0.15);
+}
+
+.profile-stat {
+  position: relative;
+
+  padding: 27px 0 27px 34px;
+
+  border-bottom: 1px solid rgba(255,255,255,0.13);
+}
+
+.profile-stat:first-child {
+  padding-top: 0;
+}
+
+.profile-stat:last-child {
+  border-bottom: 0;
+}
+
+.profile-stat-number {
+  display: block;
+
+  margin-bottom: 5px;
+
+  color: #fff;
+
+  font-size: clamp(38px, 4vw, 58px);
+  font-weight: 800;
+  line-height: 1;
+
+  letter-spacing: -0.06em;
+}
+
+.profile-stat-label {
+  display: block;
+
+  max-width: 230px;
+
+  color: rgba(255,255,255,0.48);
+
+  font-size: 11px;
+  line-height: 1.6;
+  font-weight: 700;
+}
+
+/* =========================================================
+   GENERAL SECTIONS
+   ========================================================= */
+
+.profile-section {
+  padding: 115px 0;
+}
+
+.profile-white {
+  background: #fff;
+}
+
+.profile-soft {
+  background:
+    linear-gradient(
+      135deg,
+      #f5f8fa 0%,
+      #eef4f7 100%
+    );
+}
+
+.profile-dark {
+  background:
+    linear-gradient(
+      135deg,
+      #041a2d 0%,
+      #092d48 100%
+    );
+
+  color: #fff;
+}
+
+.profile-section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr);
+  gap: 80px;
+
+  align-items: end;
+
+  margin: 22px 0 65px;
+}
+
+.profile-section-head h2 {
+  margin-bottom: 0;
+
+  font-size: clamp(42px, 5.2vw, 72px);
+  line-height: 0.97;
+
+  font-weight: 800;
+}
+
+.profile-section-head h2 span {
+  color: var(--profile-red);
+}
+
+.profile-section-head > p {
+  margin-bottom: 5px;
+
+  max-width: 520px;
+
+  color: var(--profile-muted);
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.profile-dark-head > p {
+  color: rgba(255,255,255,0.56);
+}
+
+/* =========================================================
+   WHO WE ARE
+   ========================================================= */
+
+.profile-story {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 90px;
+
+  padding-top: 15px;
+}
+
+.profile-story-lead {
+  font-size: clamp(24px, 2.4vw, 34px);
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.profile-story-copy {
+  max-width: 700px;
+}
+
+.profile-story-copy p {
+  margin-bottom: 22px;
+
+  color: var(--profile-muted);
+
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.profile-story-copy p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================================
+   PHILOSOPHY
+   ========================================================= */
+
+.profile-philosophy-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 100px;
+
+  margin-top: 60px;
+}
+
+.profile-philosophy-title {
+  position: sticky;
+  top: 110px;
+  align-self: start;
+}
+
+.profile-philosophy-title h2 {
+  margin-bottom: 25px;
+
+  font-size: clamp(50px, 6vw, 86px);
+  line-height: 0.9;
+
+  font-weight: 800;
+}
+
+.profile-philosophy-title h2 span {
+  color: var(--profile-red);
+}
+
+.profile-philosophy-title p {
+  max-width: 330px;
+
+  color: var(--profile-muted);
+
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.profile-philosophy-content {
+  border-top: 1px solid var(--profile-line);
+}
+
+.profile-philosophy-card {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 25px;
+
+  padding: 30px 0;
+
+  border-bottom: 1px solid var(--profile-line);
+
+  transition: padding-left 180ms ease;
+}
+
+.profile-philosophy-card:hover {
+  padding-left: 10px;
+}
+
+.profile-number {
+  color: var(--profile-red);
+
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+
+.profile-philosophy-card h3 {
+  margin-bottom: 10px;
+
+  font-size: 21px;
+}
+
+.profile-philosophy-card p {
+  max-width: 650px;
+
+  margin-bottom: 0;
+
+  color: var(--profile-muted);
+
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* =========================================================
+   SERVICES
+   ========================================================= */
+
+.profile-service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+
+  margin-top: 55px;
+
+  background: rgba(255,255,255,0.13);
+}
+
+.profile-service-card {
+  position: relative;
+
+  min-height: 300px;
+
+  padding: 32px;
+
+  background: rgba(255,255,255,0.035);
+
+  transition:
+    background 220ms ease,
+    transform 220ms ease;
+}
+
+.profile-service-card:hover {
+  background: rgba(255,255,255,0.08);
+  transform: translateY(-4px);
+}
+
+.profile-service-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 60px;
+
+  color: rgba(255,255,255,0.65);
+}
+
+.profile-service-top span {
+  color: var(--profile-red);
+
+  font-size: 11px;
+  font-weight: 900;
+}
+
+.profile-service-card h3 {
+  max-width: 260px;
+
+  margin-bottom: 15px;
+
+  font-size: 23px;
+  line-height: 1.1;
+}
+
+.profile-service-card p {
+  margin-bottom: 30px;
+
+  color: rgba(255,255,255,0.52);
+
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.profile-service-line {
+  width: 35px;
+  height: 2px;
+
+  background: var(--profile-red);
+
+  transition: width 200ms ease;
+}
+
+.profile-service-card:hover .profile-service-line {
+  width: 70px;
+}
+
+/* =========================================================
+   TECHNICAL CAPABILITIES
+   ========================================================= */
+
+.profile-technical-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+
+  border-top: 1px solid var(--profile-line);
+  border-left: 1px solid var(--profile-line);
+}
+
+.profile-technical-item {
+  display: grid;
+  grid-template-columns: 40px 22px 1fr;
+  gap: 12px;
+
+  align-items: center;
+
+  min-height: 66px;
+
+  padding: 12px 18px;
+
+  border-right: 1px solid var(--profile-line);
+  border-bottom: 1px solid var(--profile-line);
+
+  transition:
+    background 180ms ease,
+    padding-left 180ms ease;
+}
+
+.profile-technical-item:hover {
+  background: #f6f9fb;
+  padding-left: 25px;
+}
+
+.profile-tech-number {
+  color: #9aabb8;
+
+  font-size: 10px;
+  font-weight: 900;
+}
+
+.profile-technical-item svg {
+  color: var(--profile-red);
+}
+
+.profile-technical-item strong {
+  font-size: 13px;
+}
+
+/* =========================================================
+   TEAM
+   ========================================================= */
+
+.profile-team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.profile-team-card {
+  position: relative;
+
+  min-height: 300px;
+
+  padding: 30px;
+
+  border: 1px solid var(--profile-line);
+
+  background: #fff;
+
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+}
+
+.profile-team-card:hover {
+  transform: translateY(-5px);
+
+  border-color: #cbd9e2;
+
+  box-shadow: 0 20px 50px rgba(6,29,50,0.09);
+}
+
+.profile-team-index {
+  margin-bottom: 50px;
+
+  color: var(--profile-red);
+
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+}
+
+.profile-team-card h3 {
+  margin-bottom: 6px;
+
+  font-size: 20px;
+}
+
+.profile-team-role {
+  color: var(--profile-red);
+
+  font-size: 10px;
+  font-weight: 900;
+
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.profile-team-card p {
+  margin-top: 25px;
+  margin-bottom: 0;
+
+  color: var(--profile-muted);
+
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+/* =========================================================
+   QUALITY
+   ========================================================= */
+
+.profile-quality {
+  padding: 110px 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      #04182a,
+      #092d48
+    );
+
+  color: #fff;
+}
+
+.profile-quality-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 110px;
+
+  align-items: center;
+}
+
+.profile-quality-copy h2 {
+  margin: 22px 0 0;
+
+  font-size: clamp(48px, 5vw, 72px);
+  line-height: 0.95;
+}
+
+.profile-quality-copy h2 span {
+  color: var(--profile-red);
+}
+
+.profile-quality-copy p {
+  max-width: 480px;
+
+  margin-top: 25px;
+
+  color: rgba(255,255,255,0.56);
+
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.profile-quality-points {
+  border-top: 1px solid rgba(255,255,255,0.14);
+}
+
+.profile-quality-points > div {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  padding: 23px 0;
+
+  border-bottom: 1px solid rgba(255,255,255,0.14);
+}
+
+.profile-quality-points svg {
+  flex: 0 0 auto;
+  color: var(--profile-red);
+}
+
+.profile-quality-points span {
+  color: rgba(255,255,255,0.72);
+
+  font-size: 14px;
+}
+
+/* =========================================================
+   CERTIFICATES
+   ========================================================= */
+
+.profile-certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.profile-certificate-card {
+  overflow: hidden;
+
+  border: 1px solid var(--profile-line);
+
+  background: #fff;
+
+  transition:
+    transform 220ms ease,
+    box-shadow 220ms ease;
+}
+
+.profile-certificate-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 22px 55px rgba(6,29,50,0.12);
+}
+
+.profile-certificate-image {
+  position: relative;
+
+  display: flex;
+  justify-content: center;
+
+  min-height: 460px;
+  padding: 24px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #edf3f7,
+      #ffffff
+    );
+}
+
+.profile-certificate-image img {
+  width: 100%;
+  height: auto;
+
+  max-height: 500px;
+
+  object-fit: contain;
+}
+
+.profile-certificate-overlay {
+  position: absolute;
+  inset: auto 20px 20px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 15px;
+
+  background: rgba(4,24,42,0.92);
+
+  color: #fff;
+
+  opacity: 0;
+
+  transform: translateY(8px);
+
+  transition:
+    opacity 180ms ease,
+    transform 180ms ease;
+}
+
+.profile-certificate-card:hover .profile-certificate-overlay {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.profile-certificate-overlay span {
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+}
+
+.profile-certificate-overlay strong {
+  color: var(--profile-red);
+  font-size: 18px;
+}
+
+.profile-certificate-info {
+  position: relative;
+
+  padding: 22px 25px;
+
+  border-top: 1px solid var(--profile-line);
+}
+
+.profile-certificate-label {
+  margin-bottom: 8px;
+
+  color: var(--profile-red);
+
+  font-size: 9px;
+  font-weight: 900;
+
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.profile-certificate-info h3 {
+  margin-bottom: 0;
+
+  font-size: 19px;
+}
+
+.profile-certificate-arrow {
+  position: absolute;
+  top: 22px;
+  right: 25px;
+
+  color: var(--profile-red);
+
+  font-size: 21px;
+}
+
+/* =========================================================
+   CTA
+   ========================================================= */
+
+.profile-cta {
+  padding: 105px 0;
+
+  background:
+    radial-gradient(
+      circle at 80% 50%,
+      rgba(229,50,47,0.12),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #04182a,
+      #0a2c47
+    );
+
+  color: #fff;
+}
+
+.profile-cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 70px;
+}
+
+.profile-cta-inner h2 {
+  max-width: 780px;
+
+  margin: 20px 0;
+
+  font-size: clamp(45px, 5.5vw, 76px);
+  line-height: 0.94;
+}
+
+.profile-cta-inner h2 span {
+  color: var(--profile-red);
+}
+
+.profile-cta-inner p {
+  max-width: 650px;
+
+  margin-bottom: 0;
+
+  color: rgba(255,255,255,0.58);
+
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.profile-cta .profile-actions {
+  flex: 0 0 auto;
+}
+
+.profile-cta .profile-btn-outline {
+  border-color: rgba(255,255,255,0.25);
+}
+
+/* =========================================================
+   RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+  .profile-wrap {
+    width: min(100% - 36px, 900px);
+  }
+
+  .profile-hero-grid,
+  .profile-story,
+  .profile-philosophy-grid,
+  .profile-feature-grid,
+  .profile-quality-grid {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .profile-hero {
+    min-height: auto;
+  }
+
+  .profile-hero-side {
+    border-left: 0;
+    border-top: 1px solid rgba(255,255,255,0.14);
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .profile-stat {
+    padding: 25px 20px;
+    border-bottom: 0;
+    border-right: 1px solid rgba(255,255,255,0.13);
+  }
+
+  .profile-stat:last-child {
+    border-right: 0;
+  }
+
+  .profile-stat:first-child {
+    padding-top: 25px;
+  }
+
+  .profile-philosophy-title {
+    position: static;
+  }
+
+  .profile-team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+
+  .profile-service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .profile-section-head {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .profile-cta-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+  .profile-wrap {
+    width: calc(100% - 28px);
+  }
+
+  .profile-section {
+    padding: 75px 0;
+  }
+
+  .profile-hero {
+    padding: 120px 0 65px;
+  }
+
+  .profile-hero h1 {
+    font-size: 54px;
+  }
+
+  .profile-hero-copy > p {
+    font-size: 14px;
+  }
+
+  .profile-hero-side {
+    display: block;
+  }
+
+  .profile-stat {
+    padding: 22px 0;
+
+    border-right: 0;
+    border-bottom: 1px solid rgba(255,255,255,0.13);
+  }
+
+  .profile-stat:first-child {
+    padding-top: 22px;
+  }
+
+  .profile-stat:last-child {
+    border-bottom: 0;
+  }
+
+  .profile-section-head {
+    margin-bottom: 42px;
+  }
+
+  .profile-section-head h2 {
+    font-size: 43px;
+  }
+
+  .profile-story {
+    gap: 30px;
+  }
+
+  .profile-story-lead {
+    font-size: 24px;
+  }
+
+  .profile-philosophy-title h2 {
+    font-size: 58px;
+  }
+
+  .profile-philosophy-card {
+    grid-template-columns: 42px 1fr;
+    gap: 15px;
+  }
+
+  .profile-service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-service-card {
+    min-height: auto;
+  }
+
+  .profile-service-top {
+    margin-bottom: 45px;
+  }
+
+  .profile-technical-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-technical-item {
+    grid-template-columns: 35px 22px 1fr;
+  }
+
+  .profile-feature {
+    padding: 75px 0;
+  }
+
+  .profile-feature-copy h2 {
+    font-size: 44px;
+  }
+
+  .profile-method-step {
+    padding: 18px;
+  }
+
+  .profile-team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-team-card {
+    min-height: auto;
+  }
+
+  .profile-quality {
+    padding: 75px 0;
+  }
+
+  .profile-quality-copy h2 {
+    font-size: 48px;
+  }
+
+  .profile-certificate-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-certificate-image {
+    min-height: 390px;
+  }
+
+  .profile-cta {
+    padding: 75px 0;
+  }
+
+  .profile-cta-inner h2 {
+    font-size: 48px;
+  }
+
+  .profile-actions {
+    width: 100%;
+  }
+
+  .profile-actions .profile-btn {
+    width: 100%;
+  }
+}
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .profile-service-card,
+  .profile-team-card,
+  .profile-certificate-card,
+  .profile-philosophy-card,
+  .profile-technical-item,
+  .profile-btn,
+  .profile-certificate-overlay {
+    transition: none;
+  }
+
+}
+
+/* =========================================================
+   SKYCON PROFILE — SHARED HEADER + FOOTER FIX
+   IMPORTANT: these selectors match the ACTUAL Header/Footer
+   markup in app/components.tsx.
+   ========================================================= */
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+body:has(.company-profile) .site-header {
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  min-height: 82px !important;
+  height: 82px !important;
+  z-index: 1000 !important;
+  background: rgba(4, 24, 42, 0.92) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.12) !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+}
+
+body:has(.company-profile) .site-header .header-inner {
+  width: min(1320px, calc(100% - 44px)) !important;
+  min-height: 82px !important;
+  height: 82px !important;
+  margin: 0 auto !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 28px !important;
+  box-sizing: border-box !important;
+}
+
+/* Brand */
+body:has(.company-profile) .site-header .brand {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 11px !important;
+  flex: 0 0 auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  background: transparent !important;
+}
+
+body:has(.company-profile) .site-header .brand > img {
+  display: block !important;
+  width: 58px !important;
+  height: 58px !important;
+  min-width: 58px !important;
+  min-height: 58px !important;
+  object-fit: contain !important;
+  background: #fff !important;
+  border-radius: 4px !important;
+  flex: 0 0 58px !important;
+}
+
+body:has(.company-profile) .site-header .brand > span {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  gap: 5px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  white-space: nowrap !important;
+}
+
+body:has(.company-profile) .site-header .brand > span strong {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #fff !important;
+  font-size: 15px !important;
+  line-height: 1 !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.035em !important;
+}
+
+body:has(.company-profile) .site-header .brand > span small {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #7dc4e9 !important;
+  font-size: 8px !important;
+  line-height: 1 !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.12em !important;
+}
+
+/* Actual nav class is .nav */
+body:has(.company-profile) .site-header nav.nav {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-end !important;
+  gap: 27px !important;
+  flex: 1 1 auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: static !important;
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+
+body:has(.company-profile) .site-header nav.nav > a {
+  position: relative !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  height: 40px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: rgba(255,255,255,0.78) !important;
+  background: transparent !important;
+  border: 0 !important;
+  font-size: 12px !important;
+  line-height: 1 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.02em !important;
+  text-decoration: none !important;
+  white-space: nowrap !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  transition: color .18s ease, transform .18s ease !important;
+}
+
+body:has(.company-profile) .site-header nav.nav > a:not(.nav-cta)::after {
+  content: "" !important;
+  position: absolute !important;
+  left: 0 !important;
+  bottom: 2px !important;
+  width: 0 !important;
+  height: 2px !important;
+  background: #e5322f !important;
+  transition: width .18s ease !important;
+}
+
+body:has(.company-profile) .site-header nav.nav > a:not(.nav-cta):hover {
+  color: #fff !important;
+  transform: translateY(-1px) !important;
+}
+
+body:has(.company-profile) .site-header nav.nav > a:not(.nav-cta):hover::after {
+  width: 100% !important;
+}
+
+/* Actual CTA class is .nav-cta */
+body:has(.company-profile) .site-header nav.nav > a.nav-cta {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 9px !important;
+  min-width: max-content !important;
+  height: 42px !important;
+  padding: 0 17px !important;
+  margin-left: 2px !important;
+  border: 1px solid #e5322f !important;
+  border-radius: 4px !important;
+  background: #e5322f !important;
+  color: #fff !important;
+  font-size: 10px !important;
+  line-height: 1 !important;
+  font-weight: 900 !important;
+  letter-spacing: .07em !important;
+  text-transform: uppercase !important;
+  white-space: nowrap !important;
+  text-decoration: none !important;
+}
+
+body:has(.company-profile) .site-header nav.nav > a.nav-cta:hover {
+  background: #c92b28 !important;
+  border-color: #c92b28 !important;
+  color: #fff !important;
+  transform: translateY(-2px) !important;
+}
+
+body:has(.company-profile) .site-header nav.nav > a.nav-cta svg {
+  width: 15px !important;
+  height: 15px !important;
+  color: #fff !important;
+  stroke: #fff !important;
+}
+
+/* Actual mobile button is .menu-btn */
+body:has(.company-profile) .site-header .menu-btn {
+  display: none !important;
+}
+
+/* =========================================================
+   FOOTER — matches actual Footer markup
+   ========================================================= */
+
+body:has(.company-profile) .footer {
+  position: relative !important;
+  padding: 70px 0 28px !important;
+  background: #021d31 !important;
+  color: rgba(255,255,255,.58) !important;
+  border-top: 1px solid rgba(255,255,255,.08) !important;
+}
+
+body:has(.company-profile) .footer .footer-grid {
+  width: min(1180px, calc(100% - 48px)) !important;
+  margin: 0 auto !important;
+  display: grid !important;
+  grid-template-columns: 1.25fr .7fr 1.15fr !important;
+  gap: 70px !important;
+  align-items: start !important;
+}
+
+body:has(.company-profile) .footer .footer-grid > div {
+  min-width: 0 !important;
+}
+
+body:has(.company-profile) .footer .footer-grid > div:first-child > img {
+  display: block !important;
+  width: 72px !important;
+  height: 72px !important;
+  object-fit: contain !important;
+  background: #fff !important;
+  border-radius: 4px !important;
+  margin-bottom: 18px !important;
+}
+
+body:has(.company-profile) .footer .footer-grid h3 {
+  margin: 0 0 14px !important;
+  color: #fff !important;
+  font-size: 18px !important;
+  line-height: 1.1 !important;
+  font-weight: 800 !important;
+  letter-spacing: .02em !important;
+}
+
+body:has(.company-profile) .footer .footer-grid h4 {
+  margin: 5px 0 20px !important;
+  color: #fff !important;
+  font-size: 12px !important;
+  line-height: 1 !important;
+  font-weight: 800 !important;
+  letter-spacing: .12em !important;
+  text-transform: uppercase !important;
+}
+
+body:has(.company-profile) .footer .footer-grid p {
+  margin: 0 0 18px !important;
+  color: rgba(255,255,255,.52) !important;
+  font-size: 12px !important;
+  line-height: 1.8 !important;
+  text-align: left !important;
+}
+
+body:has(.company-profile) .footer .footer-grid > div:first-child > p {
+  max-width: 330px !important;
+}
+
+body:has(.company-profile) .footer .footer-grid > div:nth-child(2),
+body:has(.company-profile) .footer .footer-grid > div:nth-child(3) {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+}
+
+body:has(.company-profile) .footer .footer-grid > div:nth-child(2) > a,
+body:has(.company-profile) .footer .footer-grid > div:nth-child(3) > a,
+body:has(.company-profile) .footer .footer-grid > div:nth-child(3) > p {
+  display: flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+  width: auto !important;
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+  color: rgba(255,255,255,.62) !important;
+  font-size: 12px !important;
+  line-height: 1.5 !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  text-align: left !important;
+}
+
+body:has(.company-profile) .footer .footer-grid > div:nth-child(2) > a:hover,
+body:has(.company-profile) .footer .footer-grid > div:nth-child(3) > a:hover {
+  color: #fff !important;
+}
+
+body:has(.company-profile) .footer .footer-grid svg {
+  flex: 0 0 auto !important;
+  width: 15px !important;
+  height: 15px !important;
+}
+
+body:has(.company-profile) .footer .socials {
+  display: flex !important;
+  align-items: center !important;
+  gap: 9px !important;
+  margin-top: 20px !important;
+}
+
+body:has(.company-profile) .footer .socials a {
+  width: 38px !important;
+  height: 38px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  border: 1px solid rgba(255,255,255,.15) !important;
+  border-radius: 50% !important;
+  color: rgba(255,255,255,.78) !important;
+  background: rgba(255,255,255,.035) !important;
+  text-decoration: none !important;
+  transition: all .18s ease !important;
+}
+
+body:has(.company-profile) .footer .socials a:hover {
+  color: #fff !important;
+  background: #e5322f !important;
+  border-color: #e5322f !important;
+  transform: translateY(-2px) !important;
+}
+
+body:has(.company-profile) .footer .socials svg {
+  width: 19px !important;
+  height: 19px !important;
+}
+
+body:has(.company-profile) .footer .footer-bottom {
+  width: min(1180px, calc(100% - 48px)) !important;
+  margin: 48px auto 0 !important;
+  padding: 20px 0 0 !important;
+  border-top: 1px solid rgba(255,255,255,.10) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 25px !important;
+  color: rgba(255,255,255,.38) !important;
+  font-size: 10px !important;
+  line-height: 1.5 !important;
+}
+
+/* =========================================================
+   RESPONSIVE HEADER
+   ========================================================= */
+
+@media (max-width: 1050px) {
+  body:has(.company-profile) .site-header .header-inner {
+    width: calc(100% - 32px) !important;
+    gap: 18px !important;
+  }
+
+  body:has(.company-profile) .site-header nav.nav {
+    gap: 17px !important;
+  }
+
+  body:has(.company-profile) .site-header nav.nav > a {
+    font-size: 10px !important;
+  }
+
+  body:has(.company-profile) .site-header nav.nav > a.nav-cta {
+    padding: 0 12px !important;
+    font-size: 9px !important;
+  }
+}
+
+@media (max-width: 800px) {
+  body:has(.company-profile) .site-header {
+    height: 70px !important;
+    min-height: 70px !important;
+  }
+
+  body:has(.company-profile) .site-header .header-inner {
+    width: calc(100% - 28px) !important;
+    height: 70px !important;
+    min-height: 70px !important;
+    gap: 10px !important;
+  }
+
+  body:has(.company-profile) .site-header .brand > img {
+    width: 46px !important;
+    height: 46px !important;
+    min-width: 46px !important;
+    min-height: 46px !important;
+    flex-basis: 46px !important;
+  }
+
+  body:has(.company-profile) .site-header .brand > span strong {
+    font-size: 12px !important;
+  }
+
+  body:has(.company-profile) .site-header .brand > span small {
+    display: none !important;
+  }
+
+  body:has(.company-profile) .site-header .menu-btn {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    height: 42px !important;
+    flex: 0 0 42px !important;
+    margin: 0 0 0 auto !important;
+    padding: 0 !important;
+    border: 1px solid rgba(255,255,255,.18) !important;
+    border-radius: 5px !important;
+    background: rgba(255,255,255,.05) !important;
+    color: #fff !important;
+    cursor: pointer !important;
+  }
+
+  body:has(.company-profile) .site-header .menu-btn svg {
+    width: 22px !important;
+    height: 22px !important;
+    color: #fff !important;
+    stroke: #fff !important;
+  }
+
+  body:has(.company-profile) .site-header nav.nav {
+    position: absolute !important;
+    top: 70px !important;
+    left: 0 !important;
+    right: 0 !important;
+    width: 100% !important;
+    display: none !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+    gap: 0 !important;
+    padding: 12px !important;
+    background: #04182a !important;
+    border-top: 1px solid rgba(255,255,255,.10) !important;
+    border-bottom: 1px solid rgba(255,255,255,.10) !important;
+  }
+
+  body:has(.company-profile) .site-header nav.nav.open {
+    display: flex !important;
+  }
+
+  body:has(.company-profile) .site-header nav.nav > a,
+  body:has(.company-profile) .site-header nav.nav > a.nav-cta {
+    width: 100% !important;
+    height: 44px !important;
+    justify-content: flex-start !important;
+    padding: 0 12px !important;
+    margin: 0 !important;
+    font-size: 11px !important;
+    box-sizing: border-box !important;
+  }
+
+  body:has(.company-profile) .site-header nav.nav > a.nav-cta {
+    justify-content: center !important;
+    margin-top: 7px !important;
+  }
+
+  body:has(.company-profile) .site-header nav.nav > a:not(.nav-cta)::after {
+    display: none !important;
+  }
+
+  body:has(.company-profile) .footer {
+    padding: 55px 0 24px !important;
+  }
+
+  body:has(.company-profile) .footer .footer-grid {
+    width: calc(100% - 28px) !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 40px 28px !important;
+  }
+
+  body:has(.company-profile) .footer .footer-grid > div:first-child {
+    grid-column: 1 / -1 !important;
+  }
+
+  body:has(.company-profile) .footer .footer-bottom {
+    width: calc(100% - 28px) !important;
+    display: block !important;
+  }
+
+  body:has(.company-profile) .footer .footer-bottom span {
+    display: block !important;
+    margin-bottom: 7px !important;
+  }
+}
+
+@media (max-width: 520px) {
+  body:has(.company-profile) .footer .footer-grid {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+
+  body:has(.company-profile) .footer .footer-grid > div:first-child {
+    grid-column: auto !important;
+  }
+}
+
+
+/* =========================================================
+   PROFILE FINAL LAYOUT POLISH
+   Fixed navigation + compact editorial layout
+   ========================================================= */
+
+/* ---------- FIXED NAVBAR ---------- */
+
+body:has(.company-profile) .site-header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 9999 !important;
+}
+
+
+/* ---------- GLOBAL PROFILE SPACING ---------- */
+
+.company-profile .profile-section {
+  padding: clamp(68px, 6.2vw, 88px) 0 !important;
+}
+
+.company-profile .profile-wrap {
+  width: min(1180px, calc(100% - 48px)) !important;
+}
+
+
+/* ---------- HERO: LESS EMPTY SPACE ---------- */
+
+.company-profile .profile-hero {
+  min-height: min(760px, 100svh) !important;
+  padding: 112px 0 68px !important;
+}
+
+.company-profile .profile-hero-grid {
+  gap: 72px !important;
+  align-items: center !important;
+}
+
+.company-profile .profile-hero h1 {
+  margin: 20px 0 22px !important;
+  font-size: clamp(56px, 6.5vw, 92px) !important;
+}
+
+.company-profile .profile-hero-copy > p {
+  margin-bottom: 28px !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
+}
+
+.company-profile .profile-stat {
+  padding: 22px 0 22px 28px !important;
+}
+
+
+/* ---------- SECTION HEADS: LABEL ABOVE HEADING ---------- */
+
+.company-profile .profile-section-head {
+  display: block !important;
+  margin: 18px 0 42px !important;
+}
+
+.company-profile .profile-section-head h2 {
+  max-width: 850px !important;
+  margin: 18px 0 0 !important;
+  font-size: clamp(48px, 5.8vw, 78px) !important;
+  line-height: .95 !important;
+}
+
+.company-profile .profile-section-head > p {
+  max-width: 610px !important;
+  margin: 20px 0 0 !important;
+  font-size: 14px !important;
+  line-height: 1.7 !important;
+}
+
+
+/* ---------- WHO WE ARE ---------- */
+
+.company-profile .profile-story {
+  grid-template-columns: .78fr 1.22fr !important;
+  gap: 70px !important;
+  padding-top: 5px !important;
+}
+
+.company-profile .profile-story-lead {
+  position: relative !important;
+  min-height: 235px !important;
+  padding-top: 8px !important;
+  font-size: clamp(24px, 2.35vw, 33px) !important;
+  line-height: 1.23 !important;
+}
+
+.company-profile .profile-story-mark {
+  width: 86px !important;
+  height: 86px !important;
+  margin-bottom: 22px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  opacity: .13 !important;
+}
+
+.company-profile .profile-story-mark img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+.company-profile .profile-story-copy p {
+  margin-bottom: 17px !important;
+  font-size: 13.5px !important;
+  line-height: 1.72 !important;
+}
+
+
+/* ---------- PHILOSOPHY ---------- */
+
+.company-profile .profile-philosophy-grid {
+  margin-top: 38px !important;
+  gap: 70px !important;
+}
+
+.company-profile .profile-philosophy-title h2 {
+  font-size: clamp(50px, 5.7vw, 82px) !important;
+}
+
+.company-profile .profile-philosophy-card {
+  padding: 24px 0 !important;
+}
+
+
+/* ---------- WHAT WE DO: LARGE HOME-PAGE STYLE HEADING ---------- */
+
+.company-profile .profile-dark .profile-section-head {
+  margin-bottom: 34px !important;
+}
+
+.company-profile .profile-dark .profile-section-head h2 {
+  max-width: 900px !important;
+  font-size: clamp(56px, 6.7vw, 92px) !important;
+  line-height: .91 !important;
+  letter-spacing: -.065em !important;
+}
+
+.company-profile .profile-dark .profile-section-head > p {
+  margin-top: 22px !important;
+  max-width: 560px !important;
+}
+
+.company-profile .profile-service-grid {
+  grid-template-columns: repeat(3, 1fr) !important;
+  gap: 1px !important;
+  margin-top: 35px !important;
+}
+
+.company-profile .profile-service-card {
+  min-height: 255px !important;
+  padding: 25px !important;
+}
+
+.company-profile .profile-service-top {
+  margin-bottom: 40px !important;
+}
+
+.company-profile .profile-service-card h3 {
+  font-size: 21px !important;
+}
+
+.company-profile .profile-service-card p {
+  margin-bottom: 22px !important;
+  font-size: 12px !important;
+  line-height: 1.65 !important;
+}
+
+
+/* ---------- TECHNICAL / WATERPROOFING ---------- */
+
+.company-profile .profile-feature {
+  padding: clamp(72px, 7vw, 98px) 0 !important;
+}
+
+.company-profile .profile-feature-grid,
+.company-profile .profile-quality-grid {
+  gap: 70px !important;
+}
+
+
+/* ---------- TEAM: COMPACT ---------- */
+
+.company-profile .profile-team-grid {
+  gap: 12px !important;
+}
+
+.company-profile .profile-team-card {
+  min-height: 265px !important;
+  padding: 25px !important;
+}
+
+.company-profile .profile-team-index {
+  margin-bottom: 35px !important;
+}
+
+.company-profile .profile-team-card p {
+  margin-top: 18px !important;
+  font-size: 12px !important;
+  line-height: 1.65 !important;
+}
+
+
+/* ---------- EQUIPMENT ---------- */
+
+
+
+
+
+
+
+
+
+
+/* ---------- MATERIALS ---------- */
+
+
+
+
+
+
+
+
+
+
+
+
+/* ---------- CERTIFICATES: 4 PER ROW ---------- */
+
+.company-profile .profile-certificate-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+}
+
+.company-profile .profile-certificate-image {
+  min-height: 300px !important;
+  height: 300px !important;
+  padding: 13px !important;
+}
+
+.company-profile .profile-certificate-image img {
+  max-height: 275px !important;
+}
+
+.company-profile .profile-certificate-info {
+  min-height: 105px !important;
+  padding: 15px 16px !important;
+}
+
+.company-profile .profile-certificate-label {
+  margin-bottom: 7px !important;
+  font-size: 8px !important;
+}
+
+.company-profile .profile-certificate-info h3 {
+  padding-right: 22px !important;
+  font-size: 15px !important;
+  line-height: 1.15 !important;
+}
+
+.company-profile .profile-certificate-arrow {
+  top: 17px !important;
+  right: 16px !important;
+  font-size: 18px !important;
+}
+
+
+/* ---------- FINAL CTA ---------- */
+
+.company-profile .profile-cta {
+  padding: clamp(72px, 6vw, 90px) 0 !important;
+}
+
+.company-profile .profile-cta-inner {
+  gap: 50px !important;
+}
+
+
+/* ---------- FLOATING SKYCON CONTACT CARD ---------- */
+
+.profile-contact-popout {
+  position: fixed !important;
+  right: 20px !important;
+  bottom: 20px !important;
+  z-index: 9998 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-end !important;
+  gap: 7px !important;
+  pointer-events: none !important;
+}
+
+.profile-contact-popout-label {
+  display: inline-flex !important;
+  align-items: center !important;
+  min-height: 25px !important;
+  padding: 0 11px !important;
+  border: 1px solid rgba(255,255,255,.14) !important;
+  border-radius: 999px !important;
+  background: rgba(4,24,42,.78) !important;
+  color: rgba(255,255,255,.82) !important;
+  font-size: 8px !important;
+  font-weight: 900 !important;
+  letter-spacing: .13em !important;
+  white-space: nowrap !important;
+  backdrop-filter: blur(14px) !important;
+  -webkit-backdrop-filter: blur(14px) !important;
+  box-shadow: 0 8px 25px rgba(2,20,34,.16) !important;
+}
+
+.profile-contact-card {
+  position: relative !important;
+  width: 205px !important;
+  min-height: 116px !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  gap: 13px !important;
+  overflow: hidden !important;
+  padding: 15px !important;
+  border: 1px solid rgba(255,255,255,.17) !important;
+  border-radius: 18px !important;
+  background: linear-gradient(145deg, rgba(255,255,255,.16), rgba(255,255,255,.055)) !important;
+  color: #fff !important;
+  text-decoration: none !important;
+  box-shadow: 0 18px 45px rgba(2,20,34,.28), inset 0 1px 0 rgba(255,255,255,.08) !important;
+  backdrop-filter: blur(18px) !important;
+  -webkit-backdrop-filter: blur(18px) !important;
+  pointer-events: auto !important;
+  transition: transform .22s ease, border-color .22s ease, box-shadow .22s ease !important;
+}
+
+.profile-contact-card:hover {
+  transform: translateY(-5px) !important;
+  border-color: rgba(255,255,255,.32) !important;
+  box-shadow: 0 24px 55px rgba(2,20,34,.34), 0 0 0 1px rgba(229,50,47,.08) !important;
+}
+
+.profile-contact-card-halo {
+  position: absolute !important;
+  width: 105px !important;
+  height: 105px !important;
+  left: -25px !important;
+  bottom: -45px !important;
+  border-radius: 50% !important;
+  background: rgba(229,50,47,.17) !important;
+  filter: blur(18px) !important;
+  pointer-events: none !important;
+}
+
+.profile-contact-card-arrow {
+  position: absolute !important;
+  top: 11px !important;
+  right: 13px !important;
+  color: rgba(255,255,255,.72) !important;
+  font-size: 18px !important;
+  line-height: 1 !important;
+  transition: transform .22s ease, color .22s ease !important;
+}
+
+.profile-contact-card:hover .profile-contact-card-arrow {
+  transform: translate(2px,-2px) !important;
+  color: #fff !important;
+}
+
+.profile-contact-card-logo {
+  position: relative !important;
+  z-index: 1 !important;
+  width: 68px !important;
+  height: 68px !important;
+  flex: 0 0 68px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  border: 1px solid rgba(255,255,255,.32) !important;
+  border-radius: 12px !important;
+  background: rgba(255,255,255,.94) !important;
+  box-shadow: 0 8px 22px rgba(0,0,0,.15) !important;
+}
+
+.profile-contact-card-logo img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+}
+
+.profile-contact-card-copy {
+  position: relative !important;
+  z-index: 1 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 5px !important;
+  padding-bottom: 3px !important;
+}
+
+.profile-contact-card-copy strong {
+  color: #fff !important;
+  font-size: 15px !important;
+  line-height: 1 !important;
+  letter-spacing: .02em !important;
+}
+
+.profile-contact-card-copy strong b {
+  color: var(--profile-red) !important;
+}
+
+.profile-contact-card-copy small {
+  max-width: 105px !important;
+  color: rgba(255,255,255,.55) !important;
+  font-size: 6px !important;
+  line-height: 1.35 !important;
+  font-weight: 800 !important;
+  letter-spacing: .08em !important;
+}
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+  .company-profile .profile-wrap {
+    width: calc(100% - 36px) !important;
+  }
+
+  .company-profile .profile-hero {
+    min-height: 0 !important;
+    padding: 120px 0 60px !important;
+  }
+
+  .company-profile .profile-hero-grid {
+    gap: 48px !important;
+  }
+
+  .company-profile .profile-section {
+    padding: 68px 0 !important;
+  }
+
+  .company-profile .profile-service-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+
+
+
+  .company-profile .profile-certificate-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .company-profile .profile-certificate-image {
+    height: 340px !important;
+    min-height: 340px !important;
+  }
+
+  .company-profile .profile-certificate-image img {
+    max-height: 310px !important;
+  }
+}
+
+
+@media (max-width: 800px) {
+
+  .company-profile .profile-wrap {
+    width: calc(100% - 30px) !important;
+  }
+
+  .company-profile .profile-section {
+    padding: 56px 0 !important;
+  }
+
+  .company-profile .profile-hero {
+    padding: 105px 0 50px !important;
+  }
+
+  .company-profile .profile-hero h1 {
+    font-size: clamp(48px, 10vw, 68px) !important;
+  }
+
+  .company-profile .profile-section-head {
+    margin-bottom: 30px !important;
+  }
+
+  .company-profile .profile-section-head h2,
+  .company-profile .profile-dark .profile-section-head h2 {
+    font-size: clamp(45px, 9vw, 62px) !important;
+  }
+
+  .company-profile .profile-story {
+    grid-template-columns: 1fr !important;
+    gap: 32px !important;
+  }
+
+  .company-profile .profile-story-lead {
+    min-height: auto !important;
+  }
+
+  .company-profile .profile-story-mark {
+    width: 64px !important;
+    height: 64px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .company-profile .profile-service-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .company-profile .profile-service-card {
+    min-height: 0 !important;
+    padding: 21px !important;
+  }
+
+
+
+  .company-profile .profile-certificate-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .company-profile .profile-certificate-image {
+    height: 290px !important;
+    min-height: 290px !important;
+  }
+
+  .company-profile .profile-certificate-image img {
+    max-height: 265px !important;
+  }
+
+  .profile-contact-popout {
+    right: 12px !important;
+    bottom: 12px !important;
+  }
+
+  .profile-contact-card {
+    width: 178px !important;
+    min-height: 94px !important;
+    gap: 10px !important;
+    padding: 11px !important;
+    border-radius: 15px !important;
+  }
+
+  .profile-contact-card-logo {
+    width: 55px !important;
+    height: 55px !important;
+    flex-basis: 55px !important;
+    border-radius: 10px !important;
+  }
+
+  .profile-contact-card-copy strong {
+    font-size: 13px !important;
+  }
+
+  .profile-contact-card-copy small {
+    font-size: 5px !important;
+  }
+
+  .profile-contact-card-arrow {
+    top: 9px !important;
+    right: 10px !important;
+    font-size: 16px !important;
+  }
+}
+
+
+@media (max-width: 520px) {
+
+  .company-profile .profile-wrap {
+    width: calc(100% - 24px) !important;
+  }
+
+  .company-profile .profile-section {
+    padding: 48px 0 !important;
+  }
+
+  .company-profile .profile-hero {
+    padding: 94px 0 42px !important;
+  }
+
+  .company-profile .profile-hero h1 {
+    font-size: 46px !important;
+    letter-spacing: -.055em !important;
+  }
+
+  .company-profile .profile-hero-copy > p {
+    font-size: 12px !important;
+  }
+
+  .company-profile .profile-section-head h2,
+  .company-profile .profile-dark .profile-section-head h2 {
+    font-size: 40px !important;
+    line-height: .94 !important;
+  }
+
+  .company-profile .profile-story-lead {
+    font-size: 25px !important;
+  }
+
+
+
+  .company-profile .profile-certificate-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .company-profile .profile-certificate-image {
+    height: 330px !important;
+    min-height: 330px !important;
+  }
+
+  .company-profile .profile-certificate-image img {
+    max-height: 300px !important;
+  }
+
+  .profile-contact-popout {
+    right: 10px !important;
+    bottom: 10px !important;
+  }
+}
+
+
+/* =========================================================
+   SKYCON PROFILE — FINAL VISUAL OVERRIDES
+   These rules intentionally come LAST so they override the
+   older profile rules above.
+   ========================================================= */
+
+.company-profile {
+  --profile-navy: #061d32;
+  --profile-navy-2: #0a2943;
+  --profile-red: #e5322f;
+  --profile-ink: #10283d;
+  --profile-muted: #64798a;
+  --profile-line: #d9e3e9;
+  --profile-soft: #f3f7f9;
+  background: #fff;
+  color: var(--profile-ink);
+}
+
+/* Keep the page compact and centered */
+.company-profile .profile-wrap {
+  width: min(1240px, calc(100% - 56px)) !important;
+}
+
+/* =========================================================
+   FIXED / TRANSPARENT NAVBAR — SAME FEEL AS HOME
+   ========================================================= */
+
+body:has(.company-profile) .site-header {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  height: 82px !important;
+  min-height: 82px !important;
+  z-index: 9999 !important;
+
+  background: rgba(4, 24, 42, 0.18) !important;
+  border-bottom: 1px solid rgba(255,255,255,0.10) !important;
+
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+
+  box-shadow: none !important;
+}
+
+/* Remove any solid header layers */
+body:has(.company-profile) .site-header::before,
+body:has(.company-profile) .site-header::after {
+  background: transparent !important;
+}
+
+body:has(.company-profile) .site-header .header-inner {
+  height: 82px !important;
+  min-height: 82px !important;
+}
+
+/* =========================================================
+   HERO — LARGE BUILDING / CONSTRUCTION IMAGE
+   ========================================================= */
+
+.company-profile .profile-hero {
+  position: relative !important;
+  min-height: 670px !important;
+  padding: 128px 0 70px !important;
+  overflow: hidden !important;
+
+  /*
+    Large high-rise / construction image.
+    Dark overlays keep the Skycon typography readable.
+  */
+  background:
+    linear-gradient(
+      90deg,
+      rgba(3, 20, 34, 0.97) 0%,
+      rgba(4, 27, 45, 0.91) 38%,
+      rgba(5, 32, 51, 0.76) 66%,
+      rgba(5, 22, 38, 0.86) 100%
+    ),
+    url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=2400&q=88")
+    center center / cover no-repeat !important;
+}
+
+/* Stronger image treatment without covering the content */
+.company-profile .profile-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background:
+    linear-gradient(
+      180deg,
+      rgba(2, 18, 31, 0.34) 0%,
+      rgba(2, 18, 31, 0.08) 45%,
+      rgba(2, 18, 31, 0.48) 100%
+    );
+}
+
+/* Fine architectural grid */
+.company-profile .profile-hero::after {
+  z-index: 0 !important;
+  opacity: 0.42 !important;
+  background-size: 72px 72px !important;
+}
+
+.company-profile .profile-hero-grid,
+.company-profile .profile-hero-copy,
+.company-profile .profile-hero-side {
+  position: relative;
+  z-index: 2;
+}
+
+/* =========================================================
+   HERO TYPOGRAPHY
+   ========================================================= */
+
+.company-profile .profile-eyebrow {
+  font-size: 13px !important;
+  line-height: 1.2 !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.16em !important;
+}
+
+.company-profile .profile-hero h1 {
+  max-width: 850px !important;
+  margin: 20px 0 22px !important;
+  font-size: clamp(58px, 6.4vw, 94px) !important;
+  line-height: 0.92 !important;
+  letter-spacing: -0.07em !important;
+}
+
+.company-profile .profile-hero-copy > p {
+  max-width: 730px !important;
+  margin-bottom: 30px !important;
+  font-size: 16px !important;
+  line-height: 1.7 !important;
+  color: rgba(255,255,255,0.78) !important;
+}
+
+/* Compact stats */
+.company-profile .profile-hero-grid {
+  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.6fr) !important;
+  gap: 70px !important;
+}
+
+.company-profile .profile-stat {
+  padding: 22px 0 22px 28px !important;
+}
+
+.company-profile .profile-stat-number {
+  font-size: clamp(40px, 4vw, 58px) !important;
+}
+
+.company-profile .profile-stat-label {
+  font-size: 12px !important;
+}
+
+/* =========================================================
+   SECTION SPACING — LESS SCROLLING
+   ========================================================= */
+
+.company-profile .profile-section {
+  padding: 76px 0 !important;
+}
+
+.company-profile .profile-section-head {
+  margin: 18px 0 42px !important;
+  gap: 55px !important;
+}
+
+.company-profile .profile-section-head h2 {
+  font-size: clamp(46px, 5vw, 70px) !important;
+  line-height: 0.96 !important;
+}
+
+/* Requested section labels — clearly visible */
+.company-profile .profile-section > .profile-wrap > .profile-eyebrow,
+.company-profile .profile-section-head > .profile-eyebrow {
+  font-size: 14px !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.17em !important;
+  color: #4e6679 !important;
+}
+
+.company-profile .profile-dark .profile-eyebrow,
+.company-profile .profile-feature .profile-eyebrow,
+.company-profile .profile-quality .profile-eyebrow,
+.company-profile .profile-cta .profile-eyebrow {
+  color: rgba(255,255,255,0.72) !important;
+}
+
+/* =========================================================
+   01 — WHO WE ARE
+   ========================================================= */
+
+.company-profile .profile-story {
+  grid-template-columns: 0.82fr 1.18fr !important;
+  gap: 70px !important;
+  padding-top: 0 !important;
+}
+
+.company-profile .profile-story-lead {
+  font-size: clamp(25px, 2.2vw, 32px) !important;
+  line-height: 1.25 !important;
+}
+
+.company-profile .profile-story-copy p {
+  margin-bottom: 15px !important;
+  font-size: 14px !important;
+  line-height: 1.72 !important;
+}
+
+/* =========================================================
+   02 — PHILOSOPHY
+   ========================================================= */
+
+.company-profile .profile-philosophy-grid {
+  grid-template-columns: 0.72fr 1.28fr !important;
+  gap: 70px !important;
+  margin-top: 42px !important;
+}
+
+.company-profile .profile-philosophy-title h2 {
+  font-size: clamp(48px, 5.3vw, 76px) !important;
+}
+
+.company-profile .profile-philosophy-card {
+  padding: 22px 0 !important;
+}
+
+.company-profile .profile-philosophy-card h3 {
+  font-size: 20px !important;
+}
+
+.company-profile .profile-philosophy-card p {
+  font-size: 13px !important;
+  line-height: 1.65 !important;
+}
+
+/* =========================================================
+   03 — WHAT WE DO
+   ========================================================= */
+
+.company-profile .profile-service-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  margin-top: 38px !important;
+}
+
+.company-profile .profile-service-card {
+  min-height: 255px !important;
+  padding: 26px !important;
+}
+
+.company-profile .profile-service-top {
+  margin-bottom: 42px !important;
+}
+
+.company-profile .profile-service-card h3 {
+  font-size: 21px !important;
+}
+
+.company-profile .profile-service-card p {
+  margin-bottom: 22px !important;
+  font-size: 13px !important;
+  line-height: 1.62 !important;
+}
+
+/* =========================================================
+   04 — TECHNICAL CAPABILITIES
+   ========================================================= */
+
+.company-profile .profile-technical-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+}
+
+.company-profile .profile-technical-item {
+  min-height: 60px !important;
+  padding: 10px 16px !important;
+}
+
+.company-profile .profile-technical-item strong {
+  font-size: 12px !important;
+}
+
+/* =========================================================
+   OTHER SECTIONS — KEEP COMPACT
+   ========================================================= */
+
+.company-profile .profile-feature {
+  padding: 78px 0 !important;
+}
+
+.company-profile .profile-team-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+}
+
+.company-profile .profile-team-card {
+  min-height: 265px !important;
+  padding: 24px !important;
+}
+
+.company-profile .profile-team-index {
+  margin-bottom: 34px !important;
+}
+
+.company-profile .profile-team-card p {
+  margin-top: 18px !important;
+  font-size: 12px !important;
+  line-height: 1.65 !important;
+}
+
+.company-profile .profile-quality {
+  padding: 78px 0 !important;
+}
+
+.company-profile .profile-certificate-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+}
+
+.company-profile .profile-certificate-image {
+  min-height: 310px !important;
+  padding: 14px !important;
+}
+
+.company-profile .profile-certificate-info {
+  padding: 16px 18px !important;
+}
+
+.company-profile .profile-certificate-info h3 {
+  font-size: 16px !important;
+}
+
+.company-profile .profile-cta {
+  padding: 78px 0 !important;
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+  body:has(.company-profile) .site-header {
+    height: 76px !important;
+    min-height: 76px !important;
+  }
+
+  body:has(.company-profile) .site-header .header-inner {
+    height: 76px !important;
+    min-height: 76px !important;
+  }
+
+  .company-profile .profile-hero {
+    min-height: 650px !important;
+    padding-top: 115px !important;
+  }
+
+  .company-profile .profile-hero-grid {
+    grid-template-columns: 1fr !important;
+    gap: 42px !important;
+  }
+
+  .company-profile .profile-hero-side {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    border-left: 0 !important;
+    border-top: 1px solid rgba(255,255,255,0.15) !important;
+  }
+
+  .company-profile .profile-stat {
+    padding: 20px !important;
+    border-right: 1px solid rgba(255,255,255,0.12) !important;
+  }
+
+  .company-profile .profile-story,
+  .company-profile .profile-philosophy-grid,
+  .company-profile .profile-feature-grid,
+  .company-profile .profile-quality-grid {
+    grid-template-columns: 1fr !important;
+    gap: 42px !important;
+  }
+
+  .company-profile .profile-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .company-profile .profile-technical-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .company-profile .profile-certificate-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 650px) {
+  body:has(.company-profile) .site-header {
+    background: rgba(4,24,42,0.32) !important;
+  }
+
+  .company-profile .profile-wrap {
+    width: calc(100% - 28px) !important;
+  }
+
+  .company-profile .profile-hero {
+    min-height: auto !important;
+    padding: 112px 0 58px !important;
+    background-position: 68% center !important;
+  }
+
+  .company-profile .profile-hero h1 {
+    font-size: 51px !important;
+  }
+
+  .company-profile .profile-hero-copy > p {
+    font-size: 14px !important;
+  }
+
+  .company-profile .profile-hero-side {
+    display: block !important;
+  }
+
+  .company-profile .profile-stat {
+    padding: 18px 0 !important;
+    border-right: 0 !important;
+    border-bottom: 1px solid rgba(255,255,255,0.12) !important;
+  }
+
+  .company-profile .profile-section {
+    padding: 58px 0 !important;
+  }
+
+  .company-profile .profile-section-head {
+    margin-bottom: 30px !important;
+  }
+
+  .company-profile .profile-section-head h2 {
+    font-size: 43px !important;
+  }
+
+  .company-profile .profile-eyebrow {
+    font-size: 11px !important;
+  }
+
+  .company-profile .profile-service-grid,
+  .company-profile .profile-technical-grid,
+  .company-profile .profile-team-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .company-profile .profile-certificate-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .company-profile .profile-certificate-image {
+    min-height: 250px !important;
+  }
+
+  .company-profile .profile-story-lead {
+    font-size: 24px !important;
+  }
+}
