@@ -2747,3 +2747,3348 @@ body:has(.company-profile) .site-header .header-inner {
     font-size: 24px !important;
   }
 }
+
+
+
+
+
+
+/* =========================================================
+   PROFILE PAGE — REQUESTED OVERRIDES
+   1. Technical Capabilities removed from TSX
+   2. Mobile cards use 2 columns to reduce scrolling
+   3. Footer rebuilt in the Home-page visual language
+   ========================================================= */
+
+/* -------------------------
+   MOBILE — 2 CARDS PER ROW
+   ------------------------- */
+@media (max-width: 650px) {
+  .company-profile .profile-wrap {
+    width: calc(100% - 24px) !important;
+  }
+
+  .company-profile .profile-section {
+    padding: 48px 0 !important;
+  }
+
+  .company-profile .profile-section-head {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+    margin: 16px 0 28px !important;
+  }
+
+  .company-profile .profile-section-head h2 {
+    font-size: 38px !important;
+    line-height: 0.98 !important;
+    letter-spacing: -0.055em !important;
+  }
+
+  .company-profile .profile-section-head > p {
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+  }
+
+  /* Services: 2 cards per row */
+  .company-profile .profile-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 1px !important;
+    margin-top: 28px !important;
+  }
+
+  .company-profile .profile-service-card {
+    min-height: 225px !important;
+    padding: 18px !important;
+  }
+
+  .company-profile .profile-service-top {
+    margin-bottom: 28px !important;
+  }
+
+  .company-profile .profile-service-top svg {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  .company-profile .profile-service-card h3 {
+    max-width: none !important;
+    margin-bottom: 10px !important;
+    font-size: 17px !important;
+    line-height: 1.08 !important;
+  }
+
+  .company-profile .profile-service-card p {
+    margin-bottom: 18px !important;
+    font-size: 11px !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Team: 2 cards per row */
+  .company-profile .profile-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+  }
+
+  .company-profile .profile-team-card {
+    min-height: 0 !important;
+    padding: 17px !important;
+  }
+
+  .company-profile .profile-team-index {
+    margin-bottom: 22px !important;
+    font-size: 9px !important;
+  }
+
+  .company-profile .profile-team-card h3 {
+    margin-bottom: 5px !important;
+    font-size: 17px !important;
+    line-height: 1.05 !important;
+  }
+
+  .company-profile .profile-team-role {
+    font-size: 8px !important;
+    line-height: 1.35 !important;
+    letter-spacing: 0.06em !important;
+  }
+
+  .company-profile .profile-team-card p {
+    margin-top: 14px !important;
+    font-size: 10.5px !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Certificates already use 2 columns — make them compact */
+  .company-profile .profile-certificate-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+  }
+
+  .company-profile .profile-certificate-image {
+    min-height: 185px !important;
+    padding: 8px !important;
+  }
+
+  .company-profile .profile-certificate-info {
+    padding: 11px 12px !important;
+  }
+
+  .company-profile .profile-certificate-label {
+    font-size: 8px !important;
+  }
+
+  .company-profile .profile-certificate-info h3 {
+    font-size: 13px !important;
+    line-height: 1.15 !important;
+  }
+
+  /* Philosophy cards remain readable but compact */
+  .company-profile .profile-philosophy-card {
+    grid-template-columns: 38px 1fr !important;
+    gap: 12px !important;
+    padding: 18px 0 !important;
+  }
+
+  .company-profile .profile-philosophy-card h3 {
+    font-size: 17px !important;
+  }
+
+  .company-profile .profile-philosophy-card p {
+    font-size: 11px !important;
+    line-height: 1.58 !important;
+  }
+
+  /* Hero stats: keep them side-by-side on mobile */
+  .company-profile .profile-hero-side {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    border-left: 0 !important;
+    border-top: 1px solid rgba(255,255,255,0.15) !important;
+  }
+
+  .company-profile .profile-stat {
+    padding: 15px 10px !important;
+    border-right: 1px solid rgba(255,255,255,0.12) !important;
+    border-bottom: 0 !important;
+  }
+
+  .company-profile .profile-stat:first-child {
+    padding-top: 15px !important;
+  }
+
+  .company-profile .profile-stat:last-child {
+    border-right: 0 !important;
+  }
+
+  .company-profile .profile-stat-number {
+    font-size: 30px !important;
+  }
+
+  .company-profile .profile-stat-label {
+    font-size: 8px !important;
+    line-height: 1.45 !important;
+  }
+}
+
+/* -------------------------
+   VERY SMALL PHONES
+   Keep the 2-column card layout
+   ------------------------- */
+@media (max-width: 380px) {
+  .company-profile .profile-wrap {
+    width: calc(100% - 18px) !important;
+  }
+
+  .company-profile .profile-service-card,
+  .company-profile .profile-team-card {
+    padding: 14px !important;
+  }
+
+  .company-profile .profile-service-card h3,
+  .company-profile .profile-team-card h3 {
+    font-size: 15px !important;
+  }
+
+  .company-profile .profile-service-card p,
+  .company-profile .profile-team-card p {
+    font-size: 9.5px !important;
+  }
+}
+
+/* =========================================================
+   HOME-PAGE STYLE FOOTER
+   ========================================================= */
+.profile-footer {
+  padding: 58px 0 22px;
+  background: linear-gradient(145deg, #021d31 0%, #062e4b 100%);
+  color: rgba(255, 255, 255, 0.62);
+  border-top: 1px solid rgba(86, 185, 233, 0.14);
+}
+
+.profile-footer-inner {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.profile-footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.75fr 1.15fr;
+  gap: 70px;
+  padding-bottom: 42px;
+}
+
+.profile-footer-company img {
+  display: block;
+  border-radius: 50%;
+  margin-bottom: 16px;
+}
+
+.profile-footer-company h3 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+}
+
+.profile-footer-company p {
+  max-width: 390px;
+  margin: 0 0 20px;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.profile-footer-socials {
+  display: flex;
+  gap: 9px;
+}
+
+.profile-footer-socials a {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.045);
+  color: #ffffff;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.profile-footer-socials a:hover {
+  transform: translateY(-3px);
+  background: rgba(86, 185, 233, 0.12);
+  border-color: rgba(86, 185, 233, 0.4);
+}
+
+.profile-footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-footer-column h4 {
+  margin: 4px 0 9px;
+  color: #7dc4e9;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.profile-footer-column a,
+.profile-footer-column p {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 11px;
+  line-height: 1.65;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.profile-footer-column a:hover {
+  color: #ffffff;
+}
+
+.profile-footer-column svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: #7dc4e9;
+}
+
+.profile-footer-contact p {
+  max-width: 360px;
+}
+
+.profile-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding-top: 19px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.profile-footer-bottom span {
+  color: rgba(255, 255, 255, 0.38);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.profile-footer-bottom a {
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 800px) {
+  .profile-footer {
+    padding: 45px 0 20px;
+  }
+
+  .profile-footer-inner {
+    width: calc(100% - 28px);
+  }
+
+  .profile-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 22px;
+    padding-bottom: 32px;
+  }
+
+  .profile-footer-company {
+    grid-column: 1 / -1;
+  }
+
+  .profile-footer-company p {
+    max-width: 520px;
+  }
+
+  .profile-footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 430px) {
+  .profile-footer-inner {
+    width: calc(100% - 24px);
+  }
+
+  .profile-footer-grid {
+    gap: 28px 16px;
+  }
+
+  .profile-footer-column a,
+  .profile-footer-column p {
+    font-size: 10px;
+  }
+}
+
+
+
+/* =========================================================
+   PROFILE PAGE — REQUESTED OVERRIDES
+   1. Technical Capabilities removed from TSX
+   2. Mobile cards use 2 columns to reduce scrolling
+   3. Footer rebuilt in the Home-page visual language
+   ========================================================= */
+
+/* -------------------------
+   MOBILE — 2 CARDS PER ROW
+   ------------------------- */
+@media (max-width: 650px) {
+  .company-profile .profile-wrap {
+    width: calc(100% - 24px) !important;
+  }
+
+  .company-profile .profile-section {
+    padding: 48px 0 !important;
+  }
+
+  .company-profile .profile-section-head {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+    margin: 16px 0 28px !important;
+  }
+
+  .company-profile .profile-section-head h2 {
+    font-size: 38px !important;
+    line-height: 0.98 !important;
+    letter-spacing: -0.055em !important;
+  }
+
+  .company-profile .profile-section-head > p {
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+  }
+
+  /* Services: 2 cards per row */
+  .company-profile .profile-service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 1px !important;
+    margin-top: 28px !important;
+  }
+
+  .company-profile .profile-service-card {
+    min-height: 225px !important;
+    padding: 18px !important;
+  }
+
+  .company-profile .profile-service-top {
+    margin-bottom: 28px !important;
+  }
+
+  .company-profile .profile-service-top svg {
+    width: 20px !important;
+    height: 20px !important;
+  }
+
+  .company-profile .profile-service-card h3 {
+    max-width: none !important;
+    margin-bottom: 10px !important;
+    font-size: 17px !important;
+    line-height: 1.08 !important;
+  }
+
+  .company-profile .profile-service-card p {
+    margin-bottom: 18px !important;
+    font-size: 11px !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Team: 2 cards per row */
+  .company-profile .profile-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+  }
+
+  .company-profile .profile-team-card {
+    min-height: 0 !important;
+    padding: 17px !important;
+  }
+
+  .company-profile .profile-team-index {
+    margin-bottom: 22px !important;
+    font-size: 9px !important;
+  }
+
+  .company-profile .profile-team-card h3 {
+    margin-bottom: 5px !important;
+    font-size: 17px !important;
+    line-height: 1.05 !important;
+  }
+
+  .company-profile .profile-team-role {
+    font-size: 8px !important;
+    line-height: 1.35 !important;
+    letter-spacing: 0.06em !important;
+  }
+
+  .company-profile .profile-team-card p {
+    margin-top: 14px !important;
+    font-size: 10.5px !important;
+    line-height: 1.55 !important;
+  }
+
+  /* Certificates already use 2 columns — make them compact */
+  .company-profile .profile-certificate-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 9px !important;
+  }
+
+  .company-profile .profile-certificate-image {
+    min-height: 185px !important;
+    padding: 8px !important;
+  }
+
+  .company-profile .profile-certificate-info {
+    padding: 11px 12px !important;
+  }
+
+  .company-profile .profile-certificate-label {
+    font-size: 8px !important;
+  }
+
+  .company-profile .profile-certificate-info h3 {
+    font-size: 13px !important;
+    line-height: 1.15 !important;
+  }
+
+  /* Philosophy cards remain readable but compact */
+  .company-profile .profile-philosophy-card {
+    grid-template-columns: 38px 1fr !important;
+    gap: 12px !important;
+    padding: 18px 0 !important;
+  }
+
+  .company-profile .profile-philosophy-card h3 {
+    font-size: 17px !important;
+  }
+
+  .company-profile .profile-philosophy-card p {
+    font-size: 11px !important;
+    line-height: 1.58 !important;
+  }
+
+  /* Hero stats: keep them side-by-side on mobile */
+  .company-profile .profile-hero-side {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    border-left: 0 !important;
+    border-top: 1px solid rgba(255,255,255,0.15) !important;
+  }
+
+  .company-profile .profile-stat {
+    padding: 15px 10px !important;
+    border-right: 1px solid rgba(255,255,255,0.12) !important;
+    border-bottom: 0 !important;
+  }
+
+  .company-profile .profile-stat:first-child {
+    padding-top: 15px !important;
+  }
+
+  .company-profile .profile-stat:last-child {
+    border-right: 0 !important;
+  }
+
+  .company-profile .profile-stat-number {
+    font-size: 30px !important;
+  }
+
+  .company-profile .profile-stat-label {
+    font-size: 8px !important;
+    line-height: 1.45 !important;
+  }
+}
+
+/* -------------------------
+   VERY SMALL PHONES
+   Keep the 2-column card layout
+   ------------------------- */
+@media (max-width: 380px) {
+  .company-profile .profile-wrap {
+    width: calc(100% - 18px) !important;
+  }
+
+  .company-profile .profile-service-card,
+  .company-profile .profile-team-card {
+    padding: 14px !important;
+  }
+
+  .company-profile .profile-service-card h3,
+  .company-profile .profile-team-card h3 {
+    font-size: 15px !important;
+  }
+
+  .company-profile .profile-service-card p,
+  .company-profile .profile-team-card p {
+    font-size: 9.5px !important;
+  }
+}
+
+/* =========================================================
+   HOME-PAGE STYLE FOOTER
+   ========================================================= */
+.profile-footer {
+  padding: 58px 0 22px;
+  background: linear-gradient(145deg, #021d31 0%, #062e4b 100%);
+  color: rgba(255, 255, 255, 0.62);
+  border-top: 1px solid rgba(86, 185, 233, 0.14);
+}
+
+.profile-footer-inner {
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+}
+
+.profile-footer-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.75fr 1.15fr;
+  gap: 70px;
+  padding-bottom: 42px;
+}
+
+.profile-footer-company img {
+  display: block;
+  border-radius: 50%;
+  margin-bottom: 16px;
+}
+
+.profile-footer-company h3 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-family: "Manrope", sans-serif;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 0.4px;
+}
+
+.profile-footer-company p {
+  max-width: 390px;
+  margin: 0 0 20px;
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.profile-footer-socials {
+  display: flex;
+  gap: 9px;
+}
+
+.profile-footer-socials a {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.045);
+  color: #ffffff;
+  transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.profile-footer-socials a:hover {
+  transform: translateY(-3px);
+  background: rgba(86, 185, 233, 0.12);
+  border-color: rgba(86, 185, 233, 0.4);
+}
+
+.profile-footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.profile-footer-column h4 {
+  margin: 4px 0 9px;
+  color: #7dc4e9;
+  font-size: 10px;
+  font-weight: 900;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+}
+
+.profile-footer-column a,
+.profile-footer-column p {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 11px;
+  line-height: 1.65;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.profile-footer-column a:hover {
+  color: #ffffff;
+}
+
+.profile-footer-column svg {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  color: #7dc4e9;
+}
+
+.profile-footer-contact p {
+  max-width: 360px;
+}
+
+.profile-footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding-top: 19px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.profile-footer-bottom span {
+  color: rgba(255, 255, 255, 0.38);
+  font-size: 9px;
+  line-height: 1.5;
+}
+
+.profile-footer-bottom a {
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+@media (max-width: 800px) {
+  .profile-footer {
+    padding: 45px 0 20px;
+  }
+
+  .profile-footer-inner {
+    width: calc(100% - 28px);
+  }
+
+  .profile-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 22px;
+    padding-bottom: 32px;
+  }
+
+  .profile-footer-company {
+    grid-column: 1 / -1;
+  }
+
+  .profile-footer-company p {
+    max-width: 520px;
+  }
+
+  .profile-footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 430px) {
+  .profile-footer-inner {
+    width: calc(100% - 24px);
+  }
+
+  .profile-footer-grid {
+    gap: 28px 16px;
+  }
+
+  .profile-footer-column a,
+  .profile-footer-column p {
+    font-size: 10px;
+  }
+}
+
+
+
+
+
+/* =========================================================
+   SKYCON PROFILE — FINAL CSS OVERRIDE
+   Compact + mobile friendly
+   ========================================================= */
+
+/* ---------------------------------------------------------
+   01 — WHO WE ARE
+   --------------------------------------------------------- */
+
+/* Remove the logo/decorative image from Who We Are */
+.profile-story-mark {
+  display: none !important;
+}
+
+/* Remove the empty space that was reserved for the logo */
+.profile-story-lead {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+.profile-story-lead img {
+  display: none !important;
+}
+
+/* Make the Who We Are text compact */
+.profile-story-copy {
+  margin-top: 18px !important;
+}
+
+.profile-story-copy p {
+  margin-bottom: 12px !important;
+  line-height: 1.65 !important;
+}
+
+.profile-story-copy p:last-child {
+  margin-bottom: 0 !important;
+}
+
+
+/* ---------------------------------------------------------
+   GENERAL — REDUCE UNNECESSARY VERTICAL SPACE
+   --------------------------------------------------------- */
+
+.profile-section {
+  padding-top: 55px !important;
+  padding-bottom: 55px !important;
+}
+
+.profile-wrap {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+
+/* ---------------------------------------------------------
+   SECTION HEADINGS
+   --------------------------------------------------------- */
+
+.profile-section-head {
+  margin-bottom: 28px !important;
+}
+
+.profile-section-head h2 {
+  margin-bottom: 10px !important;
+}
+
+.profile-section-head p {
+  margin-bottom: 0 !important;
+  line-height: 1.6 !important;
+}
+
+
+/* ---------------------------------------------------------
+   02 — WORKING PHILOSOPHY
+   --------------------------------------------------------- */
+
+.profile-philosophy-grid {
+  gap: 16px !important;
+}
+
+.profile-philosophy-card {
+  padding: 22px !important;
+}
+
+.profile-philosophy-card h3 {
+  margin-bottom: 8px !important;
+}
+
+.profile-philosophy-card p {
+  line-height: 1.55 !important;
+}
+
+
+/* ---------------------------------------------------------
+   TEAM
+   --------------------------------------------------------- */
+
+.profile-team-grid {
+  gap: 16px !important;
+}
+
+.profile-team-card {
+  padding: 22px !important;
+}
+
+.profile-team-card h3 {
+  margin-bottom: 5px !important;
+}
+
+.profile-team-card p {
+  line-height: 1.55 !important;
+  margin-bottom: 0 !important;
+}
+
+
+/* ---------------------------------------------------------
+   QUALITY / CLIENT COMMITMENT
+   --------------------------------------------------------- */
+
+.profile-quality-grid {
+  gap: 14px !important;
+}
+
+.profile-quality-card {
+  padding: 20px !important;
+}
+
+.profile-quality-card p {
+  line-height: 1.55 !important;
+}
+
+
+/* ---------------------------------------------------------
+   CERTIFICATES
+   --------------------------------------------------------- */
+
+.profile-certificates-grid,
+.profile-certs-grid {
+  gap: 14px !important;
+}
+
+.profile-certificate-card,
+.profile-cert-card {
+  padding: 14px !important;
+}
+
+
+/* ---------------------------------------------------------
+   CTA
+   --------------------------------------------------------- */
+
+.profile-cta {
+  margin-top: 0 !important;
+  padding-top: 45px !important;
+  padding-bottom: 45px !important;
+}
+
+.profile-cta h2 {
+  margin-bottom: 10px !important;
+}
+
+.profile-cta p {
+  margin-bottom: 18px !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 768px) {
+
+  /* Overall page spacing */
+  .profile-section {
+    padding-top: 34px !important;
+    padding-bottom: 34px !important;
+  }
+
+  .profile-wrap {
+    width: calc(100% - 28px) !important;
+    max-width: none !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+
+  /* -------------------------------------------------------
+     SECTION HEADINGS
+     ------------------------------------------------------- */
+
+  .profile-section-head {
+    margin-bottom: 18px !important;
+  }
+
+  .profile-section-head h2 {
+    font-size: 28px !important;
+    line-height: 1.08 !important;
+  }
+
+  .profile-section-head p {
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+  }
+
+
+  /* -------------------------------------------------------
+     WHO WE ARE
+     ------------------------------------------------------- */
+
+  .profile-story {
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
+  }
+
+  .profile-story-lead {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .profile-story-lead img,
+  .profile-story-mark {
+    display: none !important;
+  }
+
+  .profile-story-copy {
+    margin-top: 12px !important;
+  }
+
+  .profile-story-copy p {
+    font-size: 14px !important;
+    line-height: 1.55 !important;
+    margin-bottom: 10px !important;
+  }
+
+
+  /* -------------------------------------------------------
+     STATS — KEEP SIDE BY SIDE
+     ------------------------------------------------------- */
+
+  .profile-stats {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    margin-top: 20px !important;
+  }
+
+  .profile-stat {
+    min-width: 0 !important;
+    padding: 14px 8px !important;
+  }
+
+  .profile-stat strong {
+    font-size: 22px !important;
+    line-height: 1 !important;
+  }
+
+  .profile-stat span {
+    font-size: 9px !important;
+    line-height: 1.25 !important;
+  }
+
+
+  /* -------------------------------------------------------
+     ALL CARD GRIDS — 2 PER ROW
+     ------------------------------------------------------- */
+
+  .profile-philosophy-grid,
+  .profile-team-grid,
+  .profile-quality-grid,
+  .profile-certificates-grid,
+  .profile-certs-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+
+  /* -------------------------------------------------------
+     PHILOSOPHY CARDS
+     ------------------------------------------------------- */
+
+  .profile-philosophy-card {
+    padding: 16px !important;
+    min-width: 0 !important;
+  }
+
+  .profile-philosophy-card h3 {
+    font-size: 16px !important;
+    line-height: 1.2 !important;
+  }
+
+  .profile-philosophy-card p {
+    font-size: 12px !important;
+    line-height: 1.45 !important;
+  }
+
+
+  /* -------------------------------------------------------
+     TEAM CARDS
+     ------------------------------------------------------- */
+
+  .profile-team-card {
+    padding: 15px !important;
+    min-width: 0 !important;
+  }
+
+  .profile-team-card h3 {
+    font-size: 16px !important;
+    line-height: 1.15 !important;
+  }
+
+  .profile-team-card .role,
+  .profile-team-card .profile-team-role {
+    font-size: 10px !important;
+  }
+
+  .profile-team-card p {
+    font-size: 11px !important;
+    line-height: 1.45 !important;
+  }
+
+
+  /* -------------------------------------------------------
+     QUALITY CARDS
+     ------------------------------------------------------- */
+
+  .profile-quality-card {
+    padding: 15px !important;
+    min-width: 0 !important;
+  }
+
+  .profile-quality-card h3 {
+    font-size: 15px !important;
+    line-height: 1.2 !important;
+  }
+
+  .profile-quality-card p {
+    font-size: 11px !important;
+    line-height: 1.45 !important;
+  }
+
+
+  /* -------------------------------------------------------
+     CERTIFICATES
+     ------------------------------------------------------- */
+
+  .profile-certificate-card,
+  .profile-cert-card {
+    padding: 8px !important;
+    min-width: 0 !important;
+  }
+
+  .profile-certificate-card img,
+  .profile-cert-card img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 170px !important;
+    object-fit: contain !important;
+  }
+
+
+  /* -------------------------------------------------------
+     CTA
+     ------------------------------------------------------- */
+
+  .profile-cta {
+    padding-top: 30px !important;
+    padding-bottom: 30px !important;
+  }
+
+  .profile-cta h2 {
+    font-size: 25px !important;
+    line-height: 1.1 !important;
+  }
+
+  .profile-cta p {
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+  }
+
+  .profile-cta-actions {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 8px !important;
+  }
+
+  .profile-cta-actions > * {
+    flex: 1 !important;
+  }
+
+
+  /* -------------------------------------------------------
+     FOOTER — COMPACT MOBILE
+     ------------------------------------------------------- */
+
+  .site-footer,
+  .profile-footer {
+    padding-top: 28px !important;
+    padding-bottom: 20px !important;
+  }
+
+  .site-footer-inner,
+  .profile-footer-inner {
+    gap: 20px !important;
+  }
+
+  .footer-grid,
+  .profile-footer-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 20px !important;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .profile-wrap {
+    width: calc(100% - 22px) !important;
+  }
+
+  .profile-section {
+    padding-top: 28px !important;
+    padding-bottom: 28px !important;
+  }
+
+  .profile-section-head h2 {
+    font-size: 24px !important;
+  }
+
+  .profile-section-head p {
+    font-size: 13px !important;
+  }
+
+  /* Keep two cards */
+  .profile-philosophy-grid,
+  .profile-team-grid,
+  .profile-quality-grid,
+  .profile-certificates-grid,
+  .profile-certs-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .profile-team-card,
+  .profile-philosophy-card,
+  .profile-quality-card {
+    padding: 12px !important;
+  }
+
+  .profile-team-card h3 {
+    font-size: 14px !important;
+  }
+
+  .profile-team-card p,
+  .profile-quality-card p,
+  .profile-philosophy-card p {
+    font-size: 10px !important;
+    line-height: 1.4 !important;
+  }
+
+  .profile-stat {
+    padding: 11px 5px !important;
+  }
+
+  .profile-stat strong {
+    font-size: 19px !important;
+  }
+
+  .profile-stat span {
+    font-size: 8px !important;
+  }
+
+}
+
+
+/* =========================================================
+   REMOVE WHAT-WE-DO SECTION IF OLD JSX STILL EXISTS
+   ========================================================= */
+
+/*
+   If the old What We Do section is still present in your
+   profile.tsx, these selectors hide it.
+
+   If your section uses the exact class below, it will disappear.
+*/
+
+.profile-services,
+.profile-what-we-do,
+.profile-services-section {
+  display: none !important;
+}
+
+
+
+
+/* =========================================================
+   SKYCON INFRA PROFILE — FINAL CLEAN OVERRIDE
+   ========================================================= */
+
+/* ---------- WHO WE ARE ---------- */
+
+.company-profile .profile-story-compact {
+  grid-template-columns: 0.85fr 1.15fr !important;
+  gap: 70px !important;
+  padding-top: 0 !important;
+}
+
+.company-profile .profile-story-lead-clean {
+  min-height: auto !important;
+  padding: 0 !important;
+  font-size: clamp(25px, 2.3vw, 34px) !important;
+  line-height: 1.25 !important;
+}
+
+/* Completely remove the old logo container if any
+   remains in cached/older markup */
+.company-profile .profile-story-mark {
+  display: none !important;
+}
+
+.company-profile .profile-story-single {
+  margin: 0 0 28px !important;
+  max-width: 680px !important;
+  color: var(--profile-muted) !important;
+  font-size: 15px !important;
+  line-height: 1.75 !important;
+}
+
+
+/* ---------- WHO WE ARE HIGHLIGHTS ---------- */
+
+.company-profile .profile-story-highlights {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+  max-width: 720px !important;
+}
+
+.company-profile .profile-story-highlight {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+
+  min-height: 70px !important;
+  padding: 13px 14px !important;
+
+  border: 1px solid var(--profile-line) !important;
+  background: #fff !important;
+
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease !important;
+}
+
+.company-profile .profile-story-highlight:hover {
+  transform: translateY(-2px) !important;
+  border-color: #c8d6df !important;
+  box-shadow: 0 10px 28px rgba(6, 29, 50, 0.07) !important;
+}
+
+.company-profile .profile-story-highlight > span {
+  width: 38px !important;
+  height: 38px !important;
+  min-width: 38px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  border-radius: 10px !important;
+
+  background: rgba(229, 50, 47, 0.08) !important;
+  color: var(--profile-red) !important;
+}
+
+.company-profile .profile-story-highlight div {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 3px !important;
+}
+
+.company-profile .profile-story-highlight strong {
+  color: var(--profile-ink) !important;
+  font-size: 12px !important;
+  line-height: 1.2 !important;
+  font-weight: 900 !important;
+}
+
+.company-profile .profile-story-highlight small {
+  color: var(--profile-muted) !important;
+  font-size: 10px !important;
+  line-height: 1.35 !important;
+}
+
+
+/* =========================================================
+   REMOVE OLD SERVICES / TECHNICAL VISUAL SPACE
+   ========================================================= */
+
+/*
+  The JSX sections are removed completely.
+  These rules only protect against old styling if a cached
+  component/class happens to remain.
+*/
+
+.company-profile .profile-service-grid,
+.company-profile .profile-technical-grid {
+  margin-top: 0;
+}
+
+
+/* =========================================================
+   TEAM — COMPACT DESKTOP
+   ========================================================= */
+
+.company-profile .profile-team-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 12px !important;
+}
+
+.company-profile .profile-team-card {
+  min-height: 245px !important;
+  padding: 23px !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.company-profile .profile-team-index {
+  margin-bottom: 26px !important;
+}
+
+.company-profile .profile-team-card h3 {
+  font-size: 19px !important;
+  line-height: 1.1 !important;
+  margin-bottom: 6px !important;
+}
+
+.company-profile .profile-team-role {
+  font-size: 9px !important;
+  line-height: 1.3 !important;
+}
+
+.company-profile .profile-team-card p {
+  margin-top: 17px !important;
+  margin-bottom: 0 !important;
+
+  font-size: 12px !important;
+  line-height: 1.6 !important;
+}
+
+
+/* =========================================================
+   PHILOSOPHY — COMPACT
+   ========================================================= */
+
+.company-profile .profile-philosophy-grid {
+  margin-top: 35px !important;
+}
+
+.company-profile .profile-philosophy-card {
+  padding: 21px 0 !important;
+}
+
+.company-profile .profile-philosophy-card h3 {
+  font-size: 19px !important;
+  margin-bottom: 7px !important;
+}
+
+.company-profile .profile-philosophy-card p {
+  font-size: 12.5px !important;
+  line-height: 1.6 !important;
+}
+
+
+/* =========================================================
+   QUALITY — COMPACT
+   ========================================================= */
+
+.company-profile .profile-quality {
+  padding: 72px 0 !important;
+}
+
+.company-profile .profile-quality-points > div {
+  padding: 19px 0 !important;
+}
+
+.company-profile .profile-quality-points span {
+  font-size: 13px !important;
+}
+
+
+/* =========================================================
+   CERTIFICATES
+   ========================================================= */
+
+.company-profile .profile-certificate-grid {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+}
+
+.company-profile .profile-certificate-image {
+  height: 300px !important;
+  min-height: 300px !important;
+  padding: 13px !important;
+}
+
+.company-profile .profile-certificate-image img {
+  max-height: 275px !important;
+  object-fit: contain !important;
+}
+
+.company-profile .profile-certificate-info {
+  min-height: 92px !important;
+  padding: 14px 15px !important;
+}
+
+.company-profile .profile-certificate-label {
+  font-size: 8px !important;
+  margin-bottom: 6px !important;
+}
+
+.company-profile .profile-certificate-info h3 {
+  font-size: 14px !important;
+  line-height: 1.15 !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+  .company-profile .profile-story-compact {
+    grid-template-columns: 1fr !important;
+    gap: 25px !important;
+  }
+
+  .company-profile .profile-story-lead-clean {
+    font-size: 25px !important;
+    line-height: 1.22 !important;
+  }
+
+  .company-profile .profile-story-single {
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+    margin-bottom: 20px !important;
+  }
+
+  .company-profile .profile-story-highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .company-profile .profile-story-highlight {
+    min-height: 64px !important;
+    padding: 10px !important;
+    gap: 9px !important;
+  }
+
+  .company-profile .profile-story-highlight > span {
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+  }
+
+  .company-profile .profile-story-highlight strong {
+    font-size: 10px !important;
+  }
+
+  .company-profile .profile-story-highlight small {
+    font-size: 8px !important;
+  }
+
+
+  /* TEAM — 2 CARDS PER ROW */
+
+  .company-profile .profile-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .company-profile .profile-team-card {
+    min-height: 0 !important;
+    padding: 15px !important;
+  }
+
+  .company-profile .profile-team-index {
+    margin-bottom: 19px !important;
+    font-size: 9px !important;
+  }
+
+  .company-profile .profile-team-card h3 {
+    font-size: 15px !important;
+    line-height: 1.12 !important;
+  }
+
+  .company-profile .profile-team-role {
+    font-size: 7.5px !important;
+    letter-spacing: 0.05em !important;
+  }
+
+  .company-profile .profile-team-card p {
+    margin-top: 12px !important;
+    font-size: 9.5px !important;
+    line-height: 1.5 !important;
+  }
+
+
+  /* PHILOSOPHY — compact */
+
+  .company-profile .profile-philosophy-grid {
+    gap: 25px !important;
+  }
+
+  .company-profile .profile-philosophy-title {
+    position: static !important;
+  }
+
+  .company-profile .profile-philosophy-title h2 {
+    font-size: 45px !important;
+  }
+
+  .company-profile .profile-philosophy-card {
+    grid-template-columns: 38px 1fr !important;
+    gap: 10px !important;
+    padding: 16px 0 !important;
+  }
+
+  .company-profile .profile-philosophy-card h3 {
+    font-size: 15px !important;
+  }
+
+  .company-profile .profile-philosophy-card p {
+    font-size: 10px !important;
+    line-height: 1.5 !important;
+  }
+
+
+  /* QUALITY — 2 columns */
+
+  .company-profile .profile-quality-grid {
+    gap: 30px !important;
+  }
+
+  .company-profile .profile-quality-copy h2 {
+    font-size: 43px !important;
+  }
+
+  .company-profile .profile-quality-points {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    border-top: 0 !important;
+  }
+
+  .company-profile .profile-quality-points > div {
+    min-height: 78px !important;
+    padding: 12px !important;
+    border: 1px solid rgba(255,255,255,0.12) !important;
+    align-items: flex-start !important;
+    gap: 9px !important;
+  }
+
+  .company-profile .profile-quality-points svg {
+    width: 17px !important;
+    min-width: 17px !important;
+  }
+
+  .company-profile .profile-quality-points span {
+    font-size: 9px !important;
+    line-height: 1.45 !important;
+  }
+
+
+  /* CERTIFICATES — 2 PER ROW */
+
+  .company-profile .profile-certificate-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .company-profile .profile-certificate-image {
+    height: 220px !important;
+    min-height: 220px !important;
+    padding: 8px !important;
+  }
+
+  .company-profile .profile-certificate-image img {
+    max-height: 205px !important;
+  }
+
+  .company-profile .profile-certificate-info {
+    min-height: 72px !important;
+    padding: 10px !important;
+  }
+
+  .company-profile .profile-certificate-label {
+    font-size: 6px !important;
+    line-height: 1.2 !important;
+  }
+
+  .company-profile .profile-certificate-info h3 {
+    font-size: 11px !important;
+  }
+
+  .company-profile .profile-certificate-arrow {
+    top: 11px !important;
+    right: 10px !important;
+    font-size: 15px !important;
+  }
+
+
+  /* CTA */
+
+  .company-profile .profile-cta {
+    padding: 58px 0 !important;
+  }
+
+  .company-profile .profile-cta-inner {
+    gap: 28px !important;
+  }
+
+  .company-profile .profile-cta-inner h2 {
+    font-size: 43px !important;
+  }
+
+  .company-profile .profile-cta-inner p {
+    font-size: 12px !important;
+    line-height: 1.65 !important;
+  }
+
+  .company-profile .profile-cta .profile-actions {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .company-profile .profile-cta .profile-btn {
+    width: 100% !important;
+    padding: 0 10px !important;
+    font-size: 9px !important;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .company-profile .profile-wrap {
+    width: calc(100% - 20px) !important;
+  }
+
+  .company-profile .profile-section {
+    padding: 44px 0 !important;
+  }
+
+  .company-profile .profile-hero {
+    padding: 92px 0 42px !important;
+  }
+
+  .company-profile .profile-hero h1 {
+    font-size: 43px !important;
+  }
+
+  .company-profile .profile-hero-copy > p {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+  }
+
+  .company-profile .profile-story-lead-clean {
+    font-size: 22px !important;
+  }
+
+  .company-profile .profile-story-single {
+    font-size: 12px !important;
+  }
+
+
+  /* KEEP 2 TEAM CARDS SIDE BY SIDE */
+
+  .company-profile .profile-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 7px !important;
+  }
+
+  .company-profile .profile-team-card {
+    padding: 12px !important;
+  }
+
+  .company-profile .profile-team-index {
+    margin-bottom: 15px !important;
+  }
+
+  .company-profile .profile-team-card h3 {
+    font-size: 13px !important;
+  }
+
+  .company-profile .profile-team-role {
+    font-size: 6.5px !important;
+  }
+
+  .company-profile .profile-team-card p {
+    font-size: 8.5px !important;
+    line-height: 1.45 !important;
+    margin-top: 10px !important;
+  }
+
+
+  /* HIGHLIGHTS */
+
+  .company-profile .profile-story-highlights {
+    gap: 6px !important;
+  }
+
+  .company-profile .profile-story-highlight {
+    min-height: 59px !important;
+    padding: 8px !important;
+  }
+
+  .company-profile .profile-story-highlight > span {
+    width: 28px !important;
+    height: 28px !important;
+    min-width: 28px !important;
+  }
+
+  .company-profile .profile-story-highlight strong {
+    font-size: 8.5px !important;
+  }
+
+  .company-profile .profile-story-highlight small {
+    font-size: 7px !important;
+  }
+
+
+  /* QUALITY */
+
+  .company-profile .profile-quality-points > div {
+    min-height: 72px !important;
+    padding: 9px !important;
+  }
+
+  .company-profile .profile-quality-points span {
+    font-size: 8px !important;
+  }
+
+
+  /* CERTIFICATES */
+
+  .company-profile .profile-certificate-image {
+    height: 190px !important;
+    min-height: 190px !important;
+  }
+
+  .company-profile .profile-certificate-image img {
+    max-height: 180px !important;
+  }
+
+  .company-profile .profile-certificate-info {
+    min-height: 67px !important;
+  }
+
+  .company-profile .profile-certificate-label {
+    font-size: 5.5px !important;
+  }
+
+  .company-profile .profile-certificate-info h3 {
+    font-size: 10px !important;
+  }
+
+}
+
+
+
+/* =========================================================
+   SKYCON PROFILE — FINAL OVERRIDE
+   ========================================================= */
+
+
+/* =========================================================
+   BACK TO HOME
+   ========================================================= */
+
+.company-profile .profile-back-wrap {
+  position: relative;
+  z-index: 20;
+  width: min(1180px, calc(100% - 48px));
+  margin: 0 auto;
+  padding: 14px 0 0;
+}
+
+.company-profile .profile-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 15px;
+
+  border: 1px solid rgba(19, 59, 91, 0.16);
+  border-radius: 999px;
+
+  background: rgba(255, 255, 255, 0.92);
+
+  color: #123b5d;
+  text-decoration: none;
+
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+
+  box-shadow: 0 5px 18px rgba(10, 40, 65, 0.06);
+
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.company-profile .profile-back-btn:hover {
+  transform: translateX(-3px);
+  border-color: rgba(19, 59, 91, 0.3);
+  background: #ffffff;
+}
+
+.company-profile .profile-back-arrow {
+  color: #ef3838;
+  font-size: 17px;
+  line-height: 1;
+}
+
+
+/* =========================================================
+   WHO WE ARE — COMPACT
+   ========================================================= */
+
+.company-profile .profile-story-compact {
+  padding-top: 8px !important;
+}
+
+.company-profile .profile-story-compact .profile-story-lead {
+  font-size: clamp(24px, 2.15vw, 31px) !important;
+  line-height: 1.27 !important;
+}
+
+.company-profile .profile-story-compact .profile-story-copy {
+  display: flex;
+  align-items: center;
+}
+
+.company-profile .profile-story-compact .profile-story-copy p {
+  margin: 0 !important;
+  font-size: 14px !important;
+  line-height: 1.75 !important;
+}
+
+
+/* =========================================================
+   WORKING PHILOSOPHY
+   Make the 3 cards visually different
+   ========================================================= */
+
+.company-profile .profile-philosophy-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.company-profile .profile-philosophy-section::after {
+  content: "";
+  position: absolute;
+  right: -120px;
+  bottom: -180px;
+
+  width: 430px;
+  height: 430px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(24, 158, 220, 0.09) 0%,
+      rgba(24, 158, 220, 0.035) 42%,
+      transparent 70%
+    );
+
+  pointer-events: none;
+}
+
+.company-profile .profile-philosophy-card {
+  position: relative;
+  overflow: hidden;
+
+  border-radius: 14px !important;
+
+  padding: 22px 24px !important;
+
+  background: rgba(255, 255, 255, 0.82) !important;
+
+  border: 1px solid rgba(16, 54, 83, 0.12) !important;
+
+  box-shadow:
+    0 7px 22px rgba(13, 48, 76, 0.045);
+
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.company-profile .profile-philosophy-card::before {
+  content: "";
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 4px;
+}
+
+.company-profile .profile-philosophy-card:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 14px 30px rgba(13, 48, 76, 0.09);
+}
+
+
+/* BLUE CARD */
+
+.company-profile .profile-philosophy-card.philosophy-blue {
+  border-color: rgba(24, 158, 220, 0.25) !important;
+}
+
+.company-profile .profile-philosophy-card.philosophy-blue::before {
+  background: #159bd8;
+}
+
+.company-profile .profile-philosophy-card.philosophy-blue
+.profile-number {
+  color: #159bd8 !important;
+  border-color: rgba(21, 155, 216, 0.35) !important;
+  background: rgba(21, 155, 216, 0.06);
+}
+
+.company-profile .profile-philosophy-card.philosophy-blue h3 {
+  color: #103b5c !important;
+}
+
+
+/* RED CARD */
+
+.company-profile .profile-philosophy-card.philosophy-red {
+  border-color: rgba(239, 56, 56, 0.24) !important;
+}
+
+.company-profile .profile-philosophy-card.philosophy-red::before {
+  background: #ef3838;
+}
+
+.company-profile .profile-philosophy-card.philosophy-red
+.profile-number {
+  color: #ef3838 !important;
+  border-color: rgba(239, 56, 56, 0.32) !important;
+  background: rgba(239, 56, 56, 0.055);
+}
+
+.company-profile .profile-philosophy-card.philosophy-red h3 {
+  color: #103b5c !important;
+}
+
+
+/* NAVY CARD */
+
+.company-profile .profile-philosophy-card.philosophy-navy {
+  border-color: rgba(12, 49, 78, 0.22) !important;
+}
+
+.company-profile .profile-philosophy-card.philosophy-navy::before {
+  background: #103b5c;
+}
+
+.company-profile .profile-philosophy-card.philosophy-navy
+.profile-number {
+  color: #103b5c !important;
+  border-color: rgba(16, 59, 92, 0.3) !important;
+  background: rgba(16, 59, 92, 0.055);
+}
+
+.company-profile .profile-philosophy-card.philosophy-navy h3 {
+  color: #103b5c !important;
+}
+
+
+/* Philosophy number */
+
+.company-profile .profile-philosophy-card .profile-number {
+  flex-shrink: 0;
+  transition: 0.2s ease;
+}
+
+
+/* =========================================================
+   TEAM
+   Desktop = 3 columns
+   Mobile = 2 columns
+   ========================================================= */
+
+.company-profile .profile-team-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 14px !important;
+}
+
+.company-profile .profile-team-card {
+  min-height: 245px !important;
+  padding: 20px !important;
+
+  border-radius: 14px !important;
+
+  background: rgba(255, 255, 255, 0.88) !important;
+
+  border: 1px solid rgba(16, 59, 92, 0.12) !important;
+
+  box-shadow:
+    0 6px 20px rgba(10, 42, 67, 0.045);
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.company-profile .profile-team-card:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 12px 26px rgba(10, 42, 67, 0.08);
+}
+
+.company-profile .profile-team-index {
+  margin-bottom: 22px !important;
+
+  width: 34px;
+  height: 34px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+
+  color: #ef3838;
+
+  border: 1px solid rgba(239, 56, 56, 0.25);
+  background: rgba(239, 56, 56, 0.04);
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.company-profile .profile-team-card h3 {
+  font-size: 18px !important;
+  line-height: 1.2 !important;
+}
+
+.company-profile .profile-team-role {
+  color: #159bd8 !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+  margin-top: 5px !important;
+}
+
+.company-profile .profile-team-card p {
+  font-size: 12px !important;
+  line-height: 1.65 !important;
+  margin-top: 15px !important;
+}
+
+
+/* =========================================================
+   REDUCE SECTION SPACING
+   ========================================================= */
+
+.company-profile .profile-section {
+  padding-top: 64px !important;
+  padding-bottom: 64px !important;
+}
+
+.company-profile .profile-section-head {
+  margin-bottom: 28px !important;
+}
+
+.company-profile .profile-quality {
+  padding-top: 64px !important;
+  padding-bottom: 64px !important;
+}
+
+.company-profile .profile-cta {
+  padding-top: 64px !important;
+  padding-bottom: 64px !important;
+}
+
+
+/* =========================================================
+   CERTIFICATES
+   ========================================================= */
+
+.company-profile .profile-certificate-grid {
+  gap: 14px !important;
+}
+
+.company-profile .profile-certificate-card {
+  border-radius: 14px !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  /* Back button */
+
+  .company-profile .profile-back-wrap {
+    width: calc(100% - 28px);
+    padding-top: 10px;
+    padding-bottom: 0;
+  }
+
+  .company-profile .profile-back-btn {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+
+
+  /* Sections */
+
+  .company-profile .profile-section {
+    padding-top: 42px !important;
+    padding-bottom: 42px !important;
+  }
+
+
+  /* Hero */
+
+  .company-profile .profile-hero {
+    padding-top: 35px !important;
+    padding-bottom: 42px !important;
+  }
+
+  .company-profile .profile-hero-grid {
+    gap: 28px !important;
+  }
+
+  .company-profile .profile-hero-copy h1 {
+    font-size: clamp(42px, 12vw, 62px) !important;
+    line-height: 0.98 !important;
+  }
+
+  .company-profile .profile-hero-copy > p {
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+  }
+
+  .company-profile .profile-actions {
+    gap: 8px !important;
+  }
+
+
+  /* Hero stats in compact 3-column row */
+
+  .company-profile .profile-hero-side {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 7px !important;
+  }
+
+  .company-profile .profile-stat {
+    min-height: 100px !important;
+    padding: 14px 10px !important;
+  }
+
+  .company-profile .profile-stat-number {
+    font-size: 25px !important;
+  }
+
+  .company-profile .profile-stat-label {
+    font-size: 9px !important;
+    line-height: 1.35 !important;
+  }
+
+
+  /* Who we are */
+
+  .company-profile .profile-story {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+
+  .company-profile .profile-story-compact {
+    padding-top: 0 !important;
+  }
+
+  .company-profile .profile-story-compact
+  .profile-story-lead {
+    font-size: 22px !important;
+    line-height: 1.3 !important;
+  }
+
+  .company-profile .profile-story-compact
+  .profile-story-copy p {
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+  }
+
+
+  /* Philosophy */
+
+  .company-profile .profile-philosophy-grid {
+    grid-template-columns: 1fr !important;
+    gap: 25px !important;
+    margin-top: 28px !important;
+  }
+
+  .company-profile .profile-philosophy-title h2 {
+    font-size: 46px !important;
+    line-height: 0.98 !important;
+  }
+
+  .company-profile .profile-philosophy-title p {
+    font-size: 12px !important;
+    max-width: 430px;
+  }
+
+  .company-profile .profile-philosophy-content {
+    gap: 9px !important;
+  }
+
+  .company-profile .profile-philosophy-card {
+    padding: 16px 15px !important;
+
+    grid-template-columns: 38px 1fr !important;
+
+    gap: 12px !important;
+  }
+
+  .company-profile .profile-philosophy-card h3 {
+    font-size: 15px !important;
+    line-height: 1.25 !important;
+  }
+
+  .company-profile .profile-philosophy-card p {
+    font-size: 11px !important;
+    line-height: 1.55 !important;
+    margin-top: 5px !important;
+  }
+
+
+  /* =====================================================
+     TEAM — 2 CARDS PER ROW
+     ===================================================== */
+
+  .company-profile .profile-team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .company-profile .profile-team-card {
+    min-height: 0 !important;
+    padding: 14px !important;
+    border-radius: 11px !important;
+  }
+
+  .company-profile .profile-team-index {
+    width: 28px;
+    height: 28px;
+
+    margin-bottom: 14px !important;
+
+    border-radius: 7px;
+
+    font-size: 9px;
+  }
+
+  .company-profile .profile-team-card h3 {
+    font-size: 14px !important;
+    line-height: 1.2 !important;
+  }
+
+  .company-profile .profile-team-role {
+    font-size: 8.5px !important;
+    line-height: 1.3 !important;
+  }
+
+  .company-profile .profile-team-card p {
+    margin-top: 10px !important;
+
+    font-size: 10px !important;
+    line-height: 1.5 !important;
+  }
+
+
+  /* Quality */
+
+  .company-profile .profile-quality {
+    padding-top: 42px !important;
+    padding-bottom: 42px !important;
+  }
+
+  .company-profile .profile-quality-grid {
+    grid-template-columns: 1fr !important;
+    gap: 25px !important;
+  }
+
+  .company-profile .profile-quality-copy h2 {
+    font-size: 42px !important;
+    line-height: 1 !important;
+  }
+
+  .company-profile .profile-quality-copy p {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+  }
+
+  .company-profile .profile-quality-points {
+    gap: 8px !important;
+  }
+
+  .company-profile .profile-quality-points > div {
+    padding: 11px 12px !important;
+    font-size: 11px !important;
+  }
+
+
+  /* Certificates */
+
+  .company-profile .profile-certificate-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .company-profile .profile-certificate-info {
+    padding: 10px !important;
+  }
+
+  .company-profile .profile-certificate-label {
+    font-size: 8px !important;
+  }
+
+  .company-profile .profile-certificate-info h3 {
+    font-size: 12px !important;
+  }
+
+
+  /* CTA */
+
+  .company-profile .profile-cta {
+    padding-top: 42px !important;
+    padding-bottom: 42px !important;
+  }
+
+  .company-profile .profile-cta-inner {
+    gap: 25px !important;
+  }
+
+  .company-profile .profile-cta-inner h2 {
+    font-size: 40px !important;
+    line-height: 1 !important;
+  }
+
+  .company-profile .profile-cta-inner p {
+    font-size: 12px !important;
+    line-height: 1.6 !important;
+  }
+
+  .company-profile .profile-cta .profile-actions {
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .company-profile .profile-team-card {
+    padding: 12px !important;
+  }
+
+  .company-profile .profile-team-card h3 {
+    font-size: 13px !important;
+  }
+
+  .company-profile .profile-team-card p {
+    font-size: 9.5px !important;
+  }
+
+  .company-profile .profile-team-role {
+    font-size: 8px !important;
+  }
+
+  .company-profile .profile-certificate-grid {
+    gap: 6px !important;
+  }
+
+}
+
+
+
+/* =========================================================
+   SKYCON PROFILE — NO HEADER VERSION
+   FINAL OVERRIDE
+   ========================================================= */
+
+
+/* =========================================================
+   REMOVE OLD HEADER EFFECTS
+   ========================================================= */
+
+.company-profile {
+  --profile-navy: #061d32;
+  --profile-navy-2: #0a2943;
+  --profile-red: #e5322f;
+  --profile-blue: #159bd8;
+  --profile-ink: #10283d;
+  --profile-muted: #63788a;
+  --profile-line: #dce5eb;
+  --profile-soft: #f3f7f9;
+  --profile-white: #ffffff;
+}
+
+
+/* =========================================================
+   BACK TO HOME
+   Since there is NO HEADER, this sits directly at the
+   beginning of the hero.
+   ========================================================= */
+
+.company-profile .profile-back-wrap {
+  position: relative;
+  z-index: 5;
+
+  width: 100%;
+
+  margin: 0 0 45px;
+  padding: 0;
+}
+
+.company-profile .profile-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 9px 15px;
+
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 999px;
+
+  background: rgba(255,255,255,0.055);
+
+  color: rgba(255,255,255,0.88);
+
+  text-decoration: none;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  transition:
+    background .2s ease,
+    border-color .2s ease,
+    transform .2s ease,
+    color .2s ease;
+}
+
+.company-profile .profile-back-btn:hover {
+  background: rgba(255,255,255,0.11);
+  border-color: rgba(255,255,255,0.32);
+  color: #fff;
+  transform: translateX(-3px);
+}
+
+.company-profile .profile-back-arrow {
+  color: #e5322f;
+  font-size: 18px;
+  line-height: 1;
+}
+
+
+/* =========================================================
+   HERO
+   NO HEADER = LESS TOP EMPTY SPACE
+   ========================================================= */
+
+.company-profile .profile-hero {
+  min-height: auto !important;
+
+  padding: 42px 0 90px !important;
+
+  display: block !important;
+}
+
+.company-profile .profile-hero .profile-wrap {
+  padding-top: 0 !important;
+}
+
+.company-profile .profile-hero-grid {
+  gap: 75px !important;
+}
+
+
+/* =========================================================
+   WHO WE ARE
+   ========================================================= */
+
+.company-profile .profile-story-compact {
+  padding-top: 0 !important;
+}
+
+.company-profile .profile-story-compact .profile-story-lead {
+  font-size: clamp(23px, 2.3vw, 32px) !important;
+  line-height: 1.28 !important;
+}
+
+.company-profile .profile-story-compact .profile-story-copy p {
+  margin: 0 !important;
+  font-size: 14px !important;
+  line-height: 1.72 !important;
+}
+
+
+/* =========================================================
+   PHILOSOPHY
+   3 DISTINCT CARDS
+   ========================================================= */
+
+.company-profile .profile-philosophy-section {
+  position: relative;
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 92% 10%,
+      rgba(21,155,216,0.09),
+      transparent 27%
+    ),
+    linear-gradient(
+      135deg,
+      #f6f9fb 0%,
+      #edf4f7 100%
+    ) !important;
+}
+
+.company-profile .profile-philosophy-grid {
+  margin-top: 42px !important;
+  gap: 70px !important;
+}
+
+.company-profile .profile-philosophy-content {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+
+  border-top: 0 !important;
+}
+
+.company-profile .profile-philosophy-card {
+  position: relative;
+
+  display: grid !important;
+  grid-template-columns: 55px 1fr !important;
+
+  gap: 20px !important;
+
+  padding: 23px 24px !important;
+
+  min-height: 150px;
+
+  border: 1px solid rgba(16,59,92,0.10) !important;
+  border-radius: 14px !important;
+
+  background: #fff !important;
+
+  box-shadow:
+    0 8px 24px rgba(8,43,69,0.045);
+
+  overflow: hidden;
+
+  transition:
+    transform .22s ease,
+    box-shadow .22s ease,
+    border-color .22s ease;
+}
+
+.company-profile .profile-philosophy-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 5px;
+  height: 100%;
+}
+
+.company-profile .profile-philosophy-card:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 15px 34px rgba(8,43,69,0.09);
+}
+
+
+/* BLUE */
+
+.company-profile .profile-philosophy-card.philosophy-blue {
+  border-color: rgba(21,155,216,0.24) !important;
+}
+
+.company-profile .profile-philosophy-card.philosophy-blue::before {
+  background: #159bd8;
+}
+
+.company-profile .profile-philosophy-card.philosophy-blue
+.profile-number {
+  color: #159bd8 !important;
+
+  background: rgba(21,155,216,0.07);
+
+  border: 1px solid rgba(21,155,216,0.22);
+
+  border-radius: 9px;
+
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* RED */
+
+.company-profile .profile-philosophy-card.philosophy-red {
+  border-color: rgba(229,50,47,0.24) !important;
+}
+
+.company-profile .profile-philosophy-card.philosophy-red::before {
+  background: #e5322f;
+}
+
+.company-profile .profile-philosophy-card.philosophy-red
+.profile-number {
+  color: #e5322f !important;
+
+  background: rgba(229,50,47,0.065);
+
+  border: 1px solid rgba(229,50,47,0.22);
+
+  border-radius: 9px;
+
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* NAVY */
+
+.company-profile .profile-philosophy-card.philosophy-navy {
+  border-color: rgba(6,29,50,0.22) !important;
+}
+
+.company-profile .profile-philosophy-card.philosophy-navy::before {
+  background: #061d32;
+}
+
+.company-profile .profile-philosophy-card.philosophy-navy
+.profile-number {
+  color: #061d32 !important;
+
+  background: rgba(6,29,50,0.06);
+
+  border: 1px solid rgba(6,29,50,0.20);
+
+  border-radius: 9px;
+
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Philosophy typography */
+
+.company-profile .profile-philosophy-card h3 {
+  margin-bottom: 8px !important;
+
+  color: #10283d !important;
+
+  font-size: 19px !important;
+  line-height: 1.2 !important;
+}
+
+.company-profile .profile-philosophy-card p {
+  margin: 0 !important;
+
+  color: #63788a !important;
+
+  font-size: 13px !important;
+  line-height: 1.65 !important;
+}
+
+
+/* =========================================================
+   TEAM
+   DESKTOP: 3
+   TABLET: 2
+   MOBILE: 2
+   ========================================================= */
+
+.company-profile .profile-team-grid {
+  display: grid !important;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr)) !important;
+
+  gap: 14px !important;
+}
+
+.company-profile .profile-team-card {
+  min-height: 250px !important;
+
+  padding: 20px !important;
+
+  border: 1px solid rgba(16,59,92,0.11) !important;
+  border-radius: 13px !important;
+
+  background: rgba(255,255,255,0.92) !important;
+
+  box-shadow:
+    0 7px 22px rgba(6,29,50,0.045);
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease,
+    border-color .2s ease;
+}
+
+.company-profile .profile-team-card:hover {
+  transform: translateY(-4px);
+
+  border-color: rgba(21,155,216,0.25) !important;
+
+  box-shadow:
+    0 15px 34px rgba(6,29,50,0.09);
+}
+
+.company-profile .profile-team-index {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 32px;
+  height: 32px;
+
+  margin-bottom: 20px !important;
+
+  border-radius: 8px;
+
+  background: rgba(229,50,47,0.055);
+
+  border: 1px solid rgba(229,50,47,0.18);
+
+  color: #e5322f !important;
+
+  font-size: 10px !important;
+  font-weight: 900 !important;
+}
+
+.company-profile .profile-team-card h3 {
+  margin-bottom: 6px !important;
+
+  color: #10283d;
+
+  font-size: 18px !important;
+  line-height: 1.2 !important;
+}
+
+.company-profile .profile-team-role {
+  color: #159bd8 !important;
+
+  font-size: 9px !important;
+  line-height: 1.3 !important;
+
+  font-weight: 900 !important;
+
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.company-profile .profile-team-card p {
+  margin-top: 15px !important;
+  margin-bottom: 0 !important;
+
+  color: #63788a !important;
+
+  font-size: 11.5px !important;
+  line-height: 1.65 !important;
+}
+
+
+/* =========================================================
+   QUALITY
+   ========================================================= */
+
+.company-profile .profile-quality {
+  padding: 78px 0 !important;
+}
+
+.company-profile .profile-quality-grid {
+  gap: 75px !important;
+}
+
+
+/* =========================================================
+   CERTIFICATES
+   ========================================================= */
+
+.company-profile .profile-certificate-grid {
+  gap: 16px !important;
+}
+
+.company-profile .profile-certificate-card {
+  border-radius: 13px !important;
+}
+
+
+/* =========================================================
+   CTA
+   ========================================================= */
+
+.company-profile .profile-cta {
+  padding: 78px 0 !important;
+}
+
+
+/* =========================================================
+   IMPORTANT:
+   Old header CSS exists in your current CSS.
+   Since Header has been removed from TSX, it has no effect,
+   but this prevents any accidental header positioning from
+   affecting this page if another wrapper is present.
+   ========================================================= */
+
+.company-profile ~ .site-header,
+.company-profile + .site-header,
+body:has(.company-profile) .site-header {
+  display: none !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .company-profile .profile-wrap {
+    width: calc(100% - 28px) !important;
+  }
+
+
+  /* HERO */
+
+  .company-profile .profile-hero {
+    padding: 18px 0 48px !important;
+  }
+
+  .company-profile .profile-back-wrap {
+    margin-bottom: 32px !important;
+  }
+
+  .company-profile .profile-back-btn {
+    padding: 8px 12px;
+
+    font-size: 10px;
+  }
+
+  .company-profile .profile-hero-grid {
+    gap: 32px !important;
+  }
+
+  .company-profile .profile-hero h1 {
+    font-size: clamp(43px, 12vw, 58px) !important;
+
+    line-height: .96 !important;
+  }
+
+  .company-profile .profile-hero-copy > p {
+    font-size: 13px !important;
+    line-height: 1.65 !important;
+
+    margin-bottom: 24px !important;
+  }
+
+
+  /* HERO STATS */
+
+  .company-profile .profile-hero-side {
+    display: grid !important;
+
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr)) !important;
+
+    gap: 6px !important;
+
+    border-left: 0 !important;
+    border-top: 1px solid rgba(255,255,255,.14) !important;
+  }
+
+  .company-profile .profile-stat {
+    min-height: 95px !important;
+
+    padding: 14px 9px !important;
+
+    border-right: 1px solid rgba(255,255,255,.12) !important;
+    border-bottom: 0 !important;
+  }
+
+  .company-profile .profile-stat:first-child {
+    padding-top: 14px !important;
+  }
+
+  .company-profile .profile-stat:last-child {
+    border-right: 0 !important;
+  }
+
+  .company-profile .profile-stat-number {
+    font-size: 25px !important;
+  }
+
+  .company-profile .profile-stat-label {
+    font-size: 8px !important;
+    line-height: 1.35 !important;
+  }
+
+
+  /* SECTIONS */
+
+  .company-profile .profile-section {
+    padding-top: 44px !important;
+    padding-bottom: 44px !important;
+  }
+
+  .company-profile .profile-section-head {
+    margin-top: 18px !important;
+    margin-bottom: 27px !important;
+  }
+
+  .company-profile .profile-section-head h2 {
+    font-size: 39px !important;
+    line-height: .98 !important;
+  }
+
+  .company-profile .profile-section-head > p {
+    font-size: 12px !important;
+    line-height: 1.65 !important;
+  }
+
+
+  /* WHO WE ARE */
+
+  .company-profile .profile-story {
+    grid-template-columns: 1fr !important;
+
+    gap: 18px !important;
+  }
+
+  .company-profile .profile-story-compact
+  .profile-story-lead {
+    font-size: 21px !important;
+    line-height: 1.3 !important;
+  }
+
+  .company-profile .profile-story-compact
+  .profile-story-copy p {
+    font-size: 12px !important;
+    line-height: 1.7 !important;
+  }
+
+
+  /* PHILOSOPHY */
+
+  .company-profile .profile-philosophy-grid {
+    grid-template-columns: 1fr !important;
+
+    gap: 28px !important;
+
+    margin-top: 28px !important;
+  }
+
+  .company-profile .profile-philosophy-title {
+    position: static !important;
+  }
+
+  .company-profile .profile-philosophy-title h2 {
+    font-size: 48px !important;
+    line-height: .94 !important;
+  }
+
+  .company-profile .profile-philosophy-title p {
+    max-width: 350px !important;
+
+    font-size: 11px !important;
+    line-height: 1.6 !important;
+  }
+
+  .company-profile .profile-philosophy-content {
+    gap: 8px !important;
+  }
+
+  .company-profile .profile-philosophy-card {
+    grid-template-columns: 39px 1fr !important;
+
+    gap: 11px !important;
+
+    min-height: 0 !important;
+
+    padding: 15px 14px !important;
+
+    border-radius: 11px !important;
+  }
+
+  .company-profile .profile-philosophy-card::before {
+    width: 4px;
+  }
+
+  .company-profile .profile-philosophy-card
+  .profile-number {
+    width: 31px !important;
+    height: 31px !important;
+
+    border-radius: 7px !important;
+
+    font-size: 9px !important;
+  }
+
+  .company-profile .profile-philosophy-card h3 {
+    font-size: 14px !important;
+    line-height: 1.25 !important;
+  }
+
+  .company-profile .profile-philosophy-card p {
+    font-size: 10px !important;
+    line-height: 1.5 !important;
+  }
+
+
+  /* =====================================================
+     TEAM — 2 PER ROW
+     ===================================================== */
+
+  .company-profile .profile-team-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 8px !important;
+  }
+
+  .company-profile .profile-team-card {
+    min-height: 0 !important;
+
+    padding: 13px !important;
+
+    border-radius: 10px !important;
+  }
+
+  .company-profile .profile-team-index {
+    width: 27px !important;
+    height: 27px !important;
+
+    margin-bottom: 12px !important;
+
+    border-radius: 6px !important;
+
+    font-size: 8px !important;
+  }
+
+  .company-profile .profile-team-card h3 {
+    font-size: 12.5px !important;
+    line-height: 1.2 !important;
+  }
+
+  .company-profile .profile-team-role {
+    font-size: 7.5px !important;
+    line-height: 1.35 !important;
+
+    letter-spacing: .045em !important;
+  }
+
+  .company-profile .profile-team-card p {
+    margin-top: 9px !important;
+
+    font-size: 9px !important;
+    line-height: 1.5 !important;
+  }
+
+
+  /* QUALITY */
+
+  .company-profile .profile-quality {
+    padding: 44px 0 !important;
+  }
+
+  .company-profile .profile-quality-grid {
+    grid-template-columns: 1fr !important;
+
+    gap: 25px !important;
+  }
+
+  .company-profile .profile-quality-copy h2 {
+    font-size: 40px !important;
+    line-height: .98 !important;
+  }
+
+  .company-profile .profile-quality-copy p {
+    font-size: 11px !important;
+    line-height: 1.65 !important;
+  }
+
+  .company-profile .profile-quality-points {
+    gap: 0 !important;
+  }
+
+  .company-profile .profile-quality-points > div {
+    padding: 13px 0 !important;
+
+    gap: 12px !important;
+
+    font-size: 10px !important;
+  }
+
+  .company-profile .profile-quality-points svg {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+
+  /* CERTIFICATES */
+
+  .company-profile .profile-certificate-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 7px !important;
+  }
+
+  .company-profile .profile-certificate-image {
+    min-height: 200px !important;
+
+    padding: 10px !important;
+  }
+
+  .company-profile .profile-certificate-info {
+    padding: 9px !important;
+  }
+
+  .company-profile .profile-certificate-label {
+    margin-bottom: 5px !important;
+
+    font-size: 6.5px !important;
+    line-height: 1.3 !important;
+  }
+
+  .company-profile .profile-certificate-info h3 {
+    font-size: 10px !important;
+    line-height: 1.2 !important;
+  }
+
+  .company-profile .profile-certificate-arrow {
+    top: 8px !important;
+    right: 9px !important;
+
+    font-size: 15px !important;
+  }
+
+
+  /* CTA */
+
+  .company-profile .profile-cta {
+    padding: 46px 0 !important;
+  }
+
+  .company-profile .profile-cta-inner {
+    flex-direction: column !important;
+
+    align-items: flex-start !important;
+
+    gap: 25px !important;
+  }
+
+  .company-profile .profile-cta-inner h2 {
+    font-size: 40px !important;
+    line-height: .98 !important;
+  }
+
+  .company-profile .profile-cta-inner p {
+    font-size: 11px !important;
+    line-height: 1.65 !important;
+  }
+
+  .company-profile .profile-cta .profile-actions {
+    width: 100% !important;
+  }
+
+  .company-profile .profile-cta .profile-btn {
+    width: 100% !important;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .company-profile .profile-team-grid {
+    gap: 6px !important;
+  }
+
+  .company-profile .profile-team-card {
+    padding: 11px !important;
+  }
+
+  .company-profile .profile-team-card h3 {
+    font-size: 11.5px !important;
+  }
+
+  .company-profile .profile-team-role {
+    font-size: 7px !important;
+  }
+
+  .company-profile .profile-team-card p {
+    font-size: 8.5px !important;
+  }
+
+  .company-profile .profile-certificate-image {
+    min-height: 180px !important;
+  }
+
+}

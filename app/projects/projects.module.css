@@ -4259,3 +4259,777 @@
     height: 27px;
   }
 }
+
+
+
+/* =========================================================
+   SKYCON PROJECTS — COMPACT MOBILE LAYOUT
+   GOAL: SHOW MORE CONTENT / LESS SCROLLING
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  /* ---------------------------------------------------------
+     PAGE / CONTAINER
+     --------------------------------------------------------- */
+
+  .container {
+    width: calc(100% - 20px) !important;
+    max-width: none !important;
+  }
+
+  /* ---------------------------------------------------------
+     HERO — MAKE IT SHORTER
+     --------------------------------------------------------- */
+
+  .hero {
+    padding: 16px 0 30px !important;
+  }
+
+  .heroGlow {
+    width: 280px !important;
+    height: 280px !important;
+    right: -150px !important;
+    bottom: -170px !important;
+  }
+
+  /* Back button */
+  .backLink {
+    margin-bottom: 22px !important;
+    padding: 7px 11px 7px 7px !important;
+    font-size: 9px !important;
+    gap: 7px !important;
+  }
+
+  .backLink span:first-child {
+    width: 23px !important;
+    height: 23px !important;
+    font-size: 13px !important;
+  }
+
+  /* ---------------------------------------------------------
+     HERO CONTENT
+     --------------------------------------------------------- */
+
+  .heroGrid {
+    grid-template-columns: 1.05fr 0.95fr !important;
+    gap: 14px !important;
+    align-items: start !important;
+  }
+
+  .heroHeadingBlock {
+    min-width: 0 !important;
+  }
+
+  .eyebrow {
+    margin-bottom: 11px !important;
+    padding-left: 23px !important;
+    font-size: 8px !important;
+    letter-spacing: 1.2px !important;
+  }
+
+  .eyebrow::before {
+    width: 16px !important;
+  }
+
+  .eyebrow::after {
+    left: 19px !important;
+    width: 3px !important;
+    height: 3px !important;
+  }
+
+  .hero h1 {
+    font-size: clamp(31px, 9vw, 43px) !important;
+    line-height: .94 !important;
+    letter-spacing: -2.3px !important;
+  }
+
+  .heroText {
+    margin-top: 12px !important;
+    font-size: 10px !important;
+    line-height: 1.45 !important;
+  }
+
+  /* ---------------------------------------------------------
+     HERO — RIGHT SIDE CARDS
+     --------------------------------------------------------- */
+
+  .heroAside {
+    gap: 6px !important;
+    max-width: none !important;
+    width: 100% !important;
+  }
+
+  .heroAside > div:first-child {
+    margin-bottom: 1px !important;
+    font-size: 7px !important;
+    letter-spacing: .12em !important;
+  }
+
+  .heroAside > div:not(:first-child) {
+    gap: 7px !important;
+    padding: 8px !important;
+    border-radius: 8px !important;
+  }
+
+  .heroAside > div:not(:first-child) > span {
+    width: 25px !important;
+    height: 25px !important;
+    border-radius: 6px !important;
+    font-size: 7px !important;
+  }
+
+  .heroAside strong {
+    font-size: 9px !important;
+    margin-bottom: 2px !important;
+    line-height: 1.15 !important;
+  }
+
+  .heroAside > div:not(:first-child) > div > span {
+    font-size: 7px !important;
+    line-height: 1.2 !important;
+  }
+
+  /* ---------------------------------------------------------
+     STATS — 2 x 2 INSTEAD OF 4 LONG ROWS
+     --------------------------------------------------------- */
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr) !important;
+
+    margin-top: 25px !important;
+
+    border-top: 1px solid rgba(255,255,255,.16) !important;
+  }
+
+  .stats div,
+  .stats div + div {
+    min-width: 0 !important;
+
+    padding: 10px 10px 8px 0 !important;
+
+    border-right: 1px solid rgba(255,255,255,.11) !important;
+    border-bottom: 1px solid rgba(255,255,255,.11) !important;
+  }
+
+  .stats div:nth-child(2),
+  .stats div:nth-child(4) {
+    padding-left: 10px !important;
+    border-right: 0 !important;
+  }
+
+  .stats div:nth-child(3),
+  .stats div:nth-child(4) {
+    border-bottom: 0 !important;
+  }
+
+  .stats strong {
+    margin-bottom: 2px !important;
+    font-size: 15px !important;
+    line-height: 1.05 !important;
+  }
+
+  .stats span {
+    font-size: 6px !important;
+    line-height: 1.15 !important;
+    letter-spacing: .7px !important;
+  }
+
+  /* ---------------------------------------------------------
+     WORK SECTION — REDUCE EMPTY SPACE
+     --------------------------------------------------------- */
+
+  .workSection {
+    padding: 30px 0 55px !important;
+  }
+
+  .workIntro {
+    margin-bottom: 17px !important;
+  }
+
+  .workEyebrow {
+    margin-bottom: 10px !important;
+  }
+
+  .workEyebrow span {
+    font-size: 7px !important;
+    letter-spacing: 1.1px !important;
+  }
+
+  .workIntro h2 {
+    margin-bottom: 8px !important;
+    font-size: 28px !important;
+    line-height: 1 !important;
+    letter-spacing: -1.3px !important;
+  }
+
+  .workIntro p {
+    margin: 0 !important;
+    max-width: 100% !important;
+    font-size: 9px !important;
+    line-height: 1.45 !important;
+  }
+
+  /* ---------------------------------------------------------
+     CATEGORY BUTTONS
+     KEEP THEM COMPACT
+     --------------------------------------------------------- */
+
+  .categoryBar {
+    display: flex !important;
+
+    flex-wrap: nowrap !important;
+
+    gap: 5px !important;
+
+    margin-bottom: 10px !important;
+    padding-bottom: 4px !important;
+
+    overflow-x: auto !important;
+    scrollbar-width: none !important;
+  }
+
+  .categoryBar::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .categoryButton {
+    flex: 0 0 auto !important;
+
+    padding: 7px 10px !important;
+
+    border-radius: 999px !important;
+
+    font-size: 7px !important;
+    letter-spacing: .7px !important;
+  }
+
+  /* ---------------------------------------------------------
+     PROJECT COUNT
+     --------------------------------------------------------- */
+
+  .projectCount {
+    margin: 16px 0 10px !important;
+    font-size: 7px !important;
+    letter-spacing: 1px !important;
+  }
+
+  .projectCount span {
+    margin-right: 5px !important;
+    font-size: 10px !important;
+  }
+
+  /* ---------------------------------------------------------
+     CATEGORY DESCRIPTION
+     --------------------------------------------------------- */
+
+  .categoryDescription {
+    margin-bottom: 20px !important;
+    padding: 17px 0 19px !important;
+  }
+
+  .categoryDescriptionLabel {
+    margin-bottom: 8px !important;
+    font-size: 7px !important;
+    letter-spacing: 1.1px !important;
+  }
+
+  .categoryDescription h2 {
+    font-size: 21px !important;
+    line-height: 1.08 !important;
+    letter-spacing: -.7px !important;
+  }
+
+  .categoryDescriptionList {
+    margin-top: 12px !important;
+    padding-left: 17px !important;
+
+    font-size: 9px !important;
+    line-height: 1.4 !important;
+  }
+
+  .categoryDescriptionList li {
+    padding-left: 2px !important;
+    margin-bottom: 7px !important;
+  }
+
+  /* ---------------------------------------------------------
+     PROJECT GRID
+     2 CARDS PER ROW
+     --------------------------------------------------------- */
+
+  .projectGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 9px !important;
+  }
+
+  .projectCard {
+    min-width: 0 !important;
+
+    border-radius: 10px !important;
+
+    box-shadow: 0 7px 20px rgba(6,45,75,.06) !important;
+  }
+
+  /* Featured project remains full width */
+  .projectFeatured {
+    grid-column: span 2 !important;
+  }
+
+  /* ---------------------------------------------------------
+     PROJECT IMAGES — MUCH SHORTER
+     --------------------------------------------------------- */
+
+  .imageWrap,
+  .projectFeatured .imageWrap {
+    height: 145px !important;
+  }
+
+  .projectFeatured .imageWrap {
+    height: 185px !important;
+  }
+
+  .projectNumber {
+    top: 9px !important;
+    left: 9px !important;
+    font-size: 7px !important;
+    letter-spacing: 1px !important;
+  }
+
+  .projectCategory {
+    left: 9px !important;
+    bottom: 9px !important;
+    font-size: 6px !important;
+    letter-spacing: .8px !important;
+  }
+
+  /* ---------------------------------------------------------
+     VIEW PROJECT
+     ALWAYS VISIBLE ON TOUCH
+     --------------------------------------------------------- */
+
+  .viewProject {
+    right: 8px !important;
+    bottom: 8px !important;
+
+    gap: 5px !important;
+
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .viewProject span {
+    font-size: 5.5px !important;
+    letter-spacing: .6px !important;
+  }
+
+  .viewProject strong {
+    width: 23px !important;
+    height: 23px !important;
+    font-size: 10px !important;
+  }
+
+  /* ---------------------------------------------------------
+     PROJECT INFORMATION
+     --------------------------------------------------------- */
+
+  .projectInfo {
+    min-width: 0 !important;
+
+    padding: 9px 10px 10px !important;
+
+    gap: 6px !important;
+  }
+
+  .projectInfo > div:first-child {
+    min-width: 0 !important;
+  }
+
+  .projectInfo span {
+    display: block !important;
+
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+
+    font-size: 6px !important;
+  }
+
+  .projectInfo h2 {
+    margin: 3px 0 0 !important;
+
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+
+    font-size: 11px !important;
+    line-height: 1.15 !important;
+
+    white-space: nowrap !important;
+    letter-spacing: -.2px !important;
+  }
+
+  .projectArrow {
+    flex: 0 0 auto !important;
+    font-size: 15px !important;
+  }
+
+  /* ---------------------------------------------------------
+     EMPTY STATE
+     --------------------------------------------------------- */
+
+  .emptyState {
+    padding: 35px 15px !important;
+    font-size: 10px !important;
+  }
+
+  /* ---------------------------------------------------------
+     MODAL
+     --------------------------------------------------------- */
+
+  .projectModal,
+  .imageModal {
+    padding: 6px !important;
+  }
+
+  .projectModalContent {
+    width: 100% !important;
+    max-height: calc(100vh - 12px) !important;
+    border-radius: 11px !important;
+  }
+
+  .closeButton,
+  .imageClose {
+    top: 10px !important;
+    right: 10px !important;
+
+    width: 34px !important;
+    height: 34px !important;
+
+    font-size: 21px !important;
+  }
+
+  .modalHeader {
+    display: flex !important;
+
+    flex-direction: column !important;
+
+    gap: 12px !important;
+
+    padding: 18px 15px 15px !important;
+  }
+
+  .modalHeader h2 {
+    margin: 5px 0 3px !important;
+
+    padding-right: 35px !important;
+
+    font-size: 22px !important;
+    line-height: 1.05 !important;
+    letter-spacing: -.8px !important;
+  }
+
+  .modalHeader p {
+    font-size: 8px !important;
+  }
+
+  .modalMeta {
+    display: flex !important;
+
+    gap: 8px !important;
+
+    margin-top: 0 !important;
+    padding-right: 0 !important;
+  }
+
+  .modalMeta div {
+    min-width: 75px !important;
+  }
+
+  .modalMeta small {
+    margin-bottom: 3px !important;
+    font-size: 6px !important;
+  }
+
+  .modalMeta strong {
+    font-size: 9px !important;
+  }
+
+  /* ---------------------------------------------------------
+     MODAL GALLERY
+     2 IMAGES PER ROW
+     --------------------------------------------------------- */
+
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 6px !important;
+
+    padding: 8px !important;
+  }
+
+  .galleryItem {
+    height: 145px !important;
+    border-radius: 7px !important;
+  }
+
+  .galleryItem span {
+    right: 6px !important;
+    bottom: 6px !important;
+
+    padding: 5px 7px !important;
+
+    font-size: 5px !important;
+  }
+
+  .scope {
+    margin: 0 8px 8px !important;
+    padding: 12px !important;
+    border-radius: 8px !important;
+  }
+
+  .scope > span {
+    font-size: 6px !important;
+  }
+
+  .scope p {
+    margin-top: 6px !important;
+
+    font-size: 9px !important;
+    line-height: 1.45 !important;
+  }
+}
+
+
+/* =========================================================
+   EXTRA COMPACT — SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .container {
+    width: calc(100% - 16px) !important;
+  }
+
+  .hero {
+    padding-top: 13px !important;
+    padding-bottom: 23px !important;
+  }
+
+  .backLink {
+    margin-bottom: 17px !important;
+  }
+
+  .heroGrid {
+    gap: 10px !important;
+  }
+
+  .hero h1 {
+    font-size: 29px !important;
+    letter-spacing: -1.8px !important;
+  }
+
+  .heroText {
+    font-size: 8px !important;
+    line-height: 1.4 !important;
+  }
+
+  .heroAside {
+    gap: 4px !important;
+  }
+
+  .heroAside > div:not(:first-child) {
+    padding: 6px !important;
+    gap: 5px !important;
+  }
+
+  .heroAside > div:not(:first-child) > span {
+    width: 21px !important;
+    height: 21px !important;
+    font-size: 6px !important;
+  }
+
+  .heroAside strong {
+    font-size: 7px !important;
+  }
+
+  .heroAside > div:not(:first-child) > div > span {
+    font-size: 5.5px !important;
+  }
+
+  .stats {
+    margin-top: 19px !important;
+  }
+
+  .stats div,
+  .stats div + div {
+    padding-top: 8px !important;
+    padding-bottom: 7px !important;
+  }
+
+  .stats strong {
+    font-size: 13px !important;
+  }
+
+  .stats span {
+    font-size: 5.5px !important;
+  }
+
+  .workSection {
+    padding-top: 24px !important;
+    padding-bottom: 40px !important;
+  }
+
+  .workIntro h2 {
+    font-size: 24px !important;
+  }
+
+  .workIntro p {
+    font-size: 8px !important;
+  }
+
+  .categoryButton {
+    padding: 6px 8px !important;
+    font-size: 6px !important;
+  }
+
+  .projectGrid {
+    gap: 7px !important;
+  }
+
+  .imageWrap,
+  .projectFeatured .imageWrap {
+    height: 125px !important;
+  }
+
+  .projectFeatured .imageWrap {
+    height: 160px !important;
+  }
+
+  .projectInfo {
+    padding: 7px 8px 8px !important;
+  }
+
+  .projectInfo h2 {
+    font-size: 9px !important;
+  }
+
+  .projectInfo span {
+    font-size: 5px !important;
+  }
+
+  .projectArrow {
+    font-size: 13px !important;
+  }
+
+  .viewProject strong {
+    width: 20px !important;
+    height: 20px !important;
+    font-size: 9px !important;
+  }
+
+  .viewProject span {
+    display: none !important;
+  }
+
+  .projectCategory {
+    font-size: 5px !important;
+  }
+
+  .projectNumber {
+    font-size: 6px !important;
+  }
+
+  .gallery {
+    gap: 5px !important;
+    padding: 6px !important;
+  }
+
+  .galleryItem {
+    height: 125px !important;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES — 320/360px
+   ========================================================= */
+
+@media (max-width: 360px) {
+
+  .container {
+    width: calc(100% - 12px) !important;
+  }
+
+  .heroGrid {
+    grid-template-columns: 1fr 0.9fr !important;
+    gap: 7px !important;
+  }
+
+  .hero h1 {
+    font-size: 26px !important;
+    letter-spacing: -1.5px !important;
+  }
+
+  .heroText {
+    font-size: 7px !important;
+  }
+
+  .heroAside > div:not(:first-child) {
+    padding: 5px !important;
+  }
+
+  .heroAside > div:not(:first-child) > span {
+    width: 18px !important;
+    height: 18px !important;
+  }
+
+  .heroAside strong {
+    font-size: 6.5px !important;
+  }
+
+  .heroAside > div:not(:first-child) > div > span {
+    display: none !important;
+  }
+
+  .stats strong {
+    font-size: 12px !important;
+  }
+
+  .stats span {
+    font-size: 5px !important;
+  }
+
+  .workIntro h2 {
+    font-size: 22px !important;
+  }
+
+  .projectGrid {
+    gap: 5px !important;
+  }
+
+  .imageWrap,
+  .projectFeatured .imageWrap {
+    height: 112px !important;
+  }
+
+  .projectFeatured .imageWrap {
+    height: 145px !important;
+  }
+
+  .projectInfo {
+    padding: 6px !important;
+  }
+
+  .projectInfo h2 {
+    font-size: 8px !important;
+  }
+
+  .projectInfo span {
+    font-size: 4.5px !important;
+  }
+
+  .projectArrow {
+    font-size: 11px !important;
+  }
+}
