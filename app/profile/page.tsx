@@ -142,7 +142,7 @@ export default function ProfilePage() {
                 <div className="profile-actions">
 
                   <Link
-                    href="/contact"
+                    href="/#contact"
                     className="profile-btn profile-btn-red"
                   >
                     Get a free estimation
