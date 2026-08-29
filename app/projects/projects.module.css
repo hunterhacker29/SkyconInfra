@@ -5135,3 +5135,38 @@
     letter-spacing: 0.4px !important;
   }
 }
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   SKYCON INFRA — PROJECTS PAGE
+   Full brand name in blue
+   ========================================================= */
+
+/* Large hero background brand */
+.heroBrandText {
+  color: rgba(21, 148, 208, 0.08) !important;
+}
+
+/* Project archive signature */
+.brandSignature,
+.brandSignature span {
+  color: #1594d0 !important;
+}
+
+/* Project-image brand stamp */
+.projectBrandStamp,
+.projectBrandStamp span {
+  color: #1594d0 !important;
+}
+
+/* Keep the logo itself untouched */
+.projectBrandStamp img {
+  opacity: 1;
+}

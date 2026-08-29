@@ -6092,3 +6092,37 @@ body:has(.company-profile) .site-header {
   }
 
 }
+
+
+
+
+
+/* =========================================================
+   SKYCON INFRA — PROFILE PAGE
+   Full brand name in blue
+   ========================================================= */
+
+/* Any explicit highlighted brand text */
+.company-profile .brand-name-highlight,
+.company-profile .brand-name-highlight span {
+  color: #1594d0 !important;
+}
+
+/* Certificate overlay */
+.company-profile .profile-certificate-overlay span {
+  color: #1594d0 !important;
+}
+
+/* CTA eyebrow brand */
+.company-profile .profile-eyebrow-light {
+  /* preserve existing eyebrow styling */
+}
+
+.company-profile .profile-eyebrow-light span {
+  color: #1594d0 !important;
+}
+
+/* Prevent brand text from inheriting red */
+.company-profile .profile-certificate-overlay span {
+  color: #1594d0 !important;
+}

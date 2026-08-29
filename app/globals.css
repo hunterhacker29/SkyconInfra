@@ -14977,3 +14977,29 @@
     font-size: 7px !important;
   }
 }
+
+
+
+
+
+
+/* =========================================================
+   SKYCON INFRA — MAIN PAGE
+   Full brand name in blue
+   ========================================================= */
+
+.brand-copy .brand-name-highlight,
+.brand-copy .brand-name-highlight span {
+  color: #1594d0 !important;
+}
+
+/* Footer brand */
+.footer-brand strong {
+  color: #1594d0 !important;
+}
+
+/* Brand used in service/video labels */
+.services-heading-mark span:first-of-type,
+.video-top-label span:first-of-type {
+  color: #1594d0 !important;
+}
