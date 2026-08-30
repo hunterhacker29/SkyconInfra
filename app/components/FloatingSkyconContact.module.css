@@ -341,3 +341,131 @@
     color: #1594d0 !important;
   }
 }
+
+
+
+/* =========================================================
+   FLOATING SKYCON CONTACT
+   LOGO — CLEAN + LARGE + FULLY VISIBLE
+   ========================================================= */
+
+
+/* =========================================================
+   DESKTOP
+   Keep current overall size, improve logo presentation
+   ========================================================= */
+
+.logo {
+  width: 72px !important;
+  height: 72px !important;
+
+  padding: 3px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  overflow: hidden !important;
+
+  background: #ffffff !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.42) !important;
+  border-radius: 12px !important;
+
+  box-shadow:
+    0 9px 22px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75) !important;
+}
+
+.logo img {
+  width: 112% !important;
+  height: 112% !important;
+
+  max-width: none !important;
+  max-height: none !important;
+
+  display: block !important;
+
+  object-fit: contain !important;
+  object-position: center !important;
+
+  border-radius: 8px !important;
+}
+
+
+/* =========================================================
+   MOBILE
+   THIS IS THE IMPORTANT PART
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .logo {
+    width: 43px !important;
+    height: 43px !important;
+
+    padding: 2px !important;
+
+    margin-bottom: 5px !important;
+
+    background: #ffffff !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.55) !important;
+    border-radius: 10px !important;
+
+    overflow: hidden !important;
+
+    box-shadow:
+      0 4px 10px rgba(0, 0, 0, 0.16),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9) !important;
+  }
+
+
+  /* Make the actual logo larger */
+  .logo img {
+    width: 118% !important;
+    height: 118% !important;
+
+    max-width: none !important;
+    max-height: none !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    border-radius: 7px !important;
+  }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+  .logo {
+    width: 36px !important;
+    height: 36px !important;
+
+    padding: 2px !important;
+
+    border-radius: 9px !important;
+  }
+
+  .logo img {
+    width: 118% !important;
+    height: 118% !important;
+
+    border-radius: 6px !important;
+  }
+}
+
+
+/* =========================================================
+   KEEP SKYCON INFRA BLUE
+   ========================================================= */
+
+.name strong,
+.name strong b {
+  color: #1594d0 !important;
+}

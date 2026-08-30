@@ -15003,3 +15003,341 @@
 .video-top-label span:first-of-type {
   color: #1594d0 !important;
 }
+
+/* =========================================================
+   SKYCON LOGO — CLEAN / NON-BOXY VERSION
+   ========================================================= */
+
+.brand-logo {
+  position: relative !important;
+
+  /* More space so the complete logo is visible */
+  width: 92px !important;
+  height: 70px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  flex-shrink: 0 !important;
+
+  /* NO visible box */
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+
+  /* White background of the image blends into navbar */
+  background: #ffffff !important;
+
+  /* Slightly soft corners */
+  border-radius: 8px !important;
+
+  /* Don't cut the logo */
+  overflow: hidden !important;
+}
+
+/* COMPLETE LOGO — NEVER CROP */
+.brand-logo img {
+  width: 100% !important;
+  height: 100% !important;
+
+  object-fit: contain !important;
+  object-position: center !important;
+
+  display: block !important;
+
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* REMOVE THE ORANGE / RED DOT */
+.brand-logo::after {
+  display: none !important;
+  content: none !important;
+}
+
+/* Clean spacing between logo and tagline */
+.brand {
+  gap: 11px !important;
+  align-items: center !important;
+}
+
+
+/* =========================
+   DESKTOP
+   ========================= */
+
+@media (min-width: 1000px) {
+  .brand-logo {
+    width: 100px !important;
+    height: 74px !important;
+  }
+}
+
+
+/* =========================
+   TABLET
+   ========================= */
+
+@media (max-width: 999px) {
+  .brand-logo {
+    width: 88px !important;
+    height: 68px !important;
+  }
+}
+
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 600px) {
+  .brand-logo {
+    width: 72px !important;
+    height: 58px !important;
+  }
+
+  .brand {
+    gap: 7px !important;
+  }
+}
+
+
+
+/* =========================================================
+   SKYCON FOOTER LOGO — CLEAN / FULLY VISIBLE
+   ========================================================= */
+
+.footer-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 14px !important;
+}
+
+/* Logo container */
+.footer-brand > img,
+.footer-brand .footer-logo,
+.footer-brand .logo {
+  width: 105px !important;
+  height: 78px !important;
+
+  object-fit: contain !important;
+  object-position: center !important;
+
+  display: block !important;
+
+  /* No box */
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+
+  /* White background */
+  background: #ffffff !important;
+
+  border-radius: 8px !important;
+}
+
+/* If the footer image is wrapped in another element */
+.footer-brand > div img,
+.footer-brand span img {
+  width: 105px !important;
+  height: 78px !important;
+
+  object-fit: contain !important;
+  object-position: center !important;
+
+  display: block !important;
+
+  border: none !important;
+  box-shadow: none !important;
+  background: #ffffff !important;
+
+  border-radius: 8px !important;
+}
+
+
+/* =========================
+   TABLET
+   ========================= */
+
+@media (max-width: 900px) {
+  .footer-brand > img,
+  .footer-brand .footer-logo,
+  .footer-brand .logo,
+  .footer-brand > div img,
+  .footer-brand span img {
+    width: 95px !important;
+    height: 72px !important;
+  }
+}
+
+
+/* =========================
+   MOBILE
+   ========================= */
+
+@media (max-width: 600px) {
+  .footer-brand {
+    gap: 10px !important;
+  }
+
+  .footer-brand > img,
+  .footer-brand .footer-logo,
+  .footer-brand .logo,
+  .footer-brand > div img,
+  .footer-brand span img {
+    width: 82px !important;
+    height: 64px !important;
+  }
+}
+
+
+/* =========================================================
+   SMALL + NATURAL LOGO
+   ========================================================= */
+
+/* NAVBAR */
+.brand-logo {
+  width: 58px !important;
+  height: 46px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  flex-shrink: 0 !important;
+  overflow: hidden !important;
+
+  background: #fff !important;
+  border: none !important;
+  border-radius: 5px !important;
+  box-shadow: none !important;
+}
+
+.brand-logo img {
+  width: 100% !important;
+  height: 100% !important;
+
+  object-fit: contain !important;
+  object-position: center !important;
+
+  display: block !important;
+}
+
+/* Remove orange/red dot */
+.brand-logo::after {
+  display: none !important;
+  content: none !important;
+}
+
+.brand {
+  gap: 8px !important;
+}
+
+
+/* FOOTER */
+.footer-brand > img {
+  width: 50px !important;
+  height: 42px !important;
+
+  object-fit: contain !important;
+  object-position: center !important;
+
+  display: block !important;
+
+  background: transparent !important;
+  border: none !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+
+
+/* FLOATING CONTACT */
+.contact .logo {
+  width: 50px !important;
+  height: 44px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  overflow: hidden !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.contact .logo img {
+  width: 100% !important;
+  height: 100% !important;
+
+  object-fit: contain !important;
+}
+
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .brand-logo {
+    width: 54px !important;
+    height: 43px !important;
+  }
+
+  .footer-brand > img {
+    width: 46px !important;
+    height: 39px !important;
+  }
+
+  .contact .logo {
+    width: 46px !important;
+    height: 41px !important;
+  }
+}
+
+
+/* =========================================================
+   FOOTER LOGO — SAME LOOK AS NAVBAR
+   ========================================================= */
+
+.footer-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+
+/* Same natural shape as navbar, just smaller */
+.footer-brand > img {
+  width: 58px !important;
+  height: 46px !important;
+
+  display: block !important;
+
+  object-fit: contain !important;
+  object-position: center !important;
+
+  background: #ffffff !important;
+
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+
+  border-radius: 5px !important;
+}
+
+
+/* Make sure no footer wrapper creates another box */
+.footer-brand > div,
+.footer-brand > span {
+  box-shadow: none !important;
+}
+
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .footer-brand > img {
+    width: 54px !important;
+    height: 43px !important;
+  }
+}
+
+
+

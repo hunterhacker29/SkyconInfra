@@ -5166,7 +5166,156 @@
   color: #1594d0 !important;
 }
 
-/* Keep the logo itself untouched */
+Keep the logo itself untouched
 .projectBrandStamp img {
   opacity: 1;
+}
+
+
+/* =========================================================
+   PROJECT LOGO BADGE — SOFTER / PREMIUM CORNERS
+   ========================================================= */
+
+.projectBrandStamp {
+  border-radius: 14px !important;
+
+  padding: 5px 9px 5px 5px !important;
+
+  background: rgba(3, 29, 49, 0.68) !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.24) !important;
+
+  box-shadow:
+    0 5px 14px rgba(0, 0, 0, 0.16),
+    0 2px 5px rgba(0, 0, 0, 0.10) !important;
+
+  backdrop-filter: blur(10px) !important;
+  -webkit-backdrop-filter: blur(10px) !important;
+
+  overflow: hidden !important;
+}
+
+.projectBrandStamp img {
+  border-radius: 9px !important;
+}
+
+
+/* MOBILE */
+@media (max-width: 700px) {
+  .projectBrandStamp {
+    border-radius: 12px !important;
+
+    padding: 4px 7px 4px 4px !important;
+  }
+
+  .projectBrandStamp img {
+    border-radius: 7px !important;
+  }
+}
+
+
+/* =========================================================
+   PROJECT LOGO STAMP
+   MOBILE ONLY — BIGGER LOGO + WHITE BACKGROUND
+   Desktop remains unchanged
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+  .projectBrandStamp {
+    /* Small but spacious enough */
+    width: 42px !important;
+    height: 42px !important;
+
+    padding: 3px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    /* White logo background */
+    background: #ffffff !important;
+
+    border: 1px solid rgba(6, 45, 75, 0.10) !important;
+
+    /* Soft rounded corners */
+    border-radius: 11px !important;
+
+    overflow: hidden !important;
+
+    box-shadow:
+      0 3px 9px rgba(0, 0, 0, 0.16),
+      0 5px 14px rgba(3, 31, 53, 0.10) !important;
+
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+
+  /* Make the ACTUAL logo large */
+  .projectBrandStamp img {
+    width: 100% !important;
+    height: 100% !important;
+
+    max-width: none !important;
+    max-height: none !important;
+
+    display: block !important;
+
+    object-fit: contain !important;
+    object-position: center !important;
+
+    border-radius: 7px !important;
+  }
+
+
+  /* Hide text on mobile */
+  .projectBrandStamp span {
+    display: none !important;
+  }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 480px) {
+
+  .projectBrandStamp {
+    width: 40px !important;
+    height: 40px !important;
+
+    padding: 3px !important;
+
+    border-radius: 10px !important;
+  }
+
+  .projectBrandStamp img {
+    width: 100% !important;
+    height: 100% !important;
+
+    border-radius: 6px !important;
+  }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 360px) {
+
+  .projectBrandStamp {
+    width: 38px !important;
+    height: 38px !important;
+
+    padding: 2px !important;
+
+    border-radius: 9px !important;
+  }
+
+  .projectBrandStamp img {
+    border-radius: 6px !important;
+  }
 }
