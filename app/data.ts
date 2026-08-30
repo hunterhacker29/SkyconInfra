@@ -2,7 +2,7 @@ export const PHONE = '917977411434';
 export const DISPLAY_PHONE = '+91 79774 11434';
 export const EMAIL = 'skyconinfra9@gmail.com';
 export const ADDRESS = 'Shop No. B8, Sun Srishti Complex, Saki Vihar Rd, Opp. Gurukripa Hotel, Chandivali, Powai, Mumbai - 400 072.';
-export const INSTAGRAM = 'https://instagram.com/skycon_infrax';
+export const INSTAGRAM = 'https://instagram.com/skycon_infra';
 
 export const partners = [
   ['asian-paints.png','Asian Paints'],['berger.png','Berger Paints'],['nerolac.png','Nerolac'],
