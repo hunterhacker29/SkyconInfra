@@ -15341,3 +15341,167 @@
 
 
 
+
+
+
+/* =========================================================
+   SKYCON LOGO — REMOVE EMPTY SIDE SPACE
+   ========================================================= */
+
+/* NAVBAR LOGO */
+.brand-logo {
+  width: 58px !important;
+  height: 46px !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #fff !important;
+  border-radius: 6px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.brand-logo img {
+  width: 135% !important;
+  height: 135% !important;
+  max-width: none !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block !important;
+}
+
+
+/* =========================================================
+   FOOTER LOGO
+   ========================================================= */
+
+.footer-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+
+.footer-brand > img {
+  width: 105px !important;
+  height: 78px !important;
+  max-width: none !important;
+
+  object-fit: cover !important;
+  object-position: center !important;
+
+  display: block !important;
+
+  background: #fff !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  border-radius: 8px !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+  .footer-brand > img {
+    width: 100px !important;
+    height: 74px !important;
+    object-fit: cover !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .brand-logo {
+    width: 54px !important;
+    height: 44px !important;
+  }
+
+  .brand-logo img {
+    width: 138% !important;
+    height: 138% !important;
+  }
+
+  .footer-brand > img {
+    width: 88px !important;
+    height: 68px !important;
+    object-fit: cover !important;
+  }
+}
+
+/* =========================================================
+   FOOTER LOGO — FINAL POLISHED SIZE
+   ========================================================= */
+
+.footer-brand {
+  display: flex !important;
+  align-items: center !important;
+  gap: 12px !important;
+}
+
+/* Clean, compact footer logo */
+.footer-brand > img {
+  width: 78px !important;
+  height: 58px !important;
+
+  max-width: 78px !important;
+  max-height: 58px !important;
+
+  object-fit: cover !important;
+  object-position: center !important;
+
+  display: block !important;
+  flex-shrink: 0 !important;
+
+  background: #fff !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+
+  border-radius: 7px !important;
+}
+
+
+/* Footer brand text */
+.footer-brand > div {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  gap: 4px !important;
+}
+
+
+/* Tablet */
+@media (max-width: 900px) {
+  .footer-brand > img {
+    width: 72px !important;
+    height: 54px !important;
+    max-width: 72px !important;
+    max-height: 54px !important;
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 600px) {
+  .footer-brand {
+    gap: 10px !important;
+  }
+
+  .footer-brand > img {
+    width: 68px !important;
+    height: 50px !important;
+    max-width: 68px !important;
+    max-height: 50px !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+
