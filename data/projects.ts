@@ -87,21 +87,21 @@ export const projects: Project[] = [
   //   ],
   // },
 
-  {
-    id: "poonam-pragati",
-    title: "Poonam Pragati",
-    location: "Andheri (E), Mumbai",
-    categoryLabel: "Building Rehabilitation",
-    categories: [],
-    configuration: "G+7, 3 Wings",
-    duration: "Project profile",
-    scope:
-      "Building rehabilitation and associated repair works as documented in the supplied company profile.",
-    images: [
-      "/images/work/projects/poonam-pragati-01-01.jpeg",
-      "/images/work/projects/poonam-pragati-02-01.jpeg",
-    ],
-  },
+  // {
+  //   id: "poonam-pragati",
+  //   title: "Poonam Pragati",
+  //   location: "Andheri (E), Mumbai",
+  //   categoryLabel: "Building Rehabilitation",
+  //   categories: [],
+  //   configuration: "G+7, 3 Wings",
+  //   duration: "Project profile",
+  //   scope:
+  //     "Building rehabilitation and associated repair works as documented in the supplied company profile.",
+  //   images: [
+  //     "/images/work/projects/poonam-pragati-01-01.jpeg",
+  //     "/images/work/projects/poonam-pragati-02-01.jpeg",
+  //   ],
+  // },
 
   // {
   //   id: "takshila-30",
@@ -227,8 +227,8 @@ export const projects: Project[] = [
   categoryLabel: "Completed Project",
   categories: ["completed"],
   images: [
-    "/images/work/completed/tk12 (1).png",
-    "/images/work/completed/tk12 (2).png",
+    "/images/work/painting/AH1.png",
+    "/images/work/painting/AH2.png",
 
   ],
 },
@@ -246,18 +246,20 @@ export const projects: Project[] = [
 
   ],
 },
-{
-  id: "completed-project-08",
-  title: "Poonam Jewel, Andheri (E)",
-  location: "Mumbai",
-  categoryLabel: "Completed Project",
-  categories: ["completed"],
-  images: [
-    "/images/work/completed/PJ1 (1).png",
-    "/images/work/completed/PJ1 (2).png",
+// {
+//   id: "completed-project-08",
+//   title: "Poonam Jewel, Andheri (E)",
+//   location: "Mumbai",
+//   categoryLabel: "Completed Project",
+//   categories: ["completed , "],
+//   images: [
+//     "/images/work/completed/PJ1 (1).png",
+//     "/images/work/completed/PJ1 (2).png",
 
-  ],
-},{
+//   ],
+// }
+
+,{
   id: "completed-project-09",
   title: "Shree Bindra Rose CHSL, Andheri (E)",
   location: "Mumbai",
