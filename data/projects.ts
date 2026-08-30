@@ -422,9 +422,9 @@ export const projects: Project[] = [
   scope:
     "Exterior painting and finishing works carried out to provide a clean, uniform and durable protective finish to the building facade.",
   images: [
-    "/images/work/painting/Tk1.png",
-    "/images/work/painting/Tk2.png",
-  ],
+  "/images/work/painting/TK1.png",
+  "/images/work/painting/TK2.png",
+],
 },
 
 {

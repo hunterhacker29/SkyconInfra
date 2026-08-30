@@ -1084,7 +1084,7 @@ export default function ProjectsPage() {
     "/images/work/painting/1.png",
     "/images/work/painting/SA2.png",
     "/images/work/painting/PJ.png",
-    "/images/work/painting/Tk1.png",
+    "/images/work/painting/TK1.png",
     "/images/work/painting/gh1.png",
     "/images/work/painting/kh1.png",
     "/images/work/painting/AD1.png",
