@@ -259,7 +259,7 @@ export const projects: Project[] = [
 //   ],
 // }
 
-,{
+{
   id: "completed-project-09",
   title: "Shree Bindra Rose CHSL, Andheri (E)",
   location: "Mumbai",
